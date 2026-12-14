@@ -1,93 +1,66 @@
 {
-  "updated_at": "2026-12-07T17:39:38.128089+00:00",
+  "updated_at": "2026-12-14T23:36:44.265536+00:00",
   "articles": [
     {
-      "title": "Le marché du sucre est ferme - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0ZUeFc0UVZYb0R2NF9ScDI1OVZST3lLeUlMRHY4ZXJCOE5CMmxkcHIwTklvN3h5Xzd6aGs3Z2t0RGpzaFFkQ19YZlBOZTRmRW5TbThueEd6SmF3RWczN0EzMzJUZ19lMXpOdC1iTWNBYnBtUVFyYzUtLUFFS2kwQl8xbk8yUGMtOE5aczZITUZ0TjVFSHY3N0IyWE7SAaIBQVVfeXFMTVd3RkpfREhTd01pT1VNNXpTbGgzdzhLaHJkT19GTTlTNU5KbVNjajBuV1pZdTdKMm1oYnlDY1lGT2JheUxxSjhxYmZRSWFuQU9YUzc0NDNGa0hwZWpNbFRNZnpyaHRCbkx4dTVYUUM0cEZITWpxMGI0bDZLeS00MHRRNF84R2JuWklWZUxKVzltODY2UkdGdmZHV3hoNGNMZldB?oc=5",
-      "description": "Le marché du sucre est ferme La France Agricole",
-      "source": "La France Agricole",
-      "published_at": "2026-12-07T14:41:44+00:00",
-      "category": "Secteur professionnel",
-      "summary": "Les informations fournies sont insuffisantes pour rédiger un résumé détaillé, le texte se limitant à indiquer que « Le marché du sucre est ferme ». Cette actualité, issue de *La France Agricole*, ne permet pas d'expliquer l'information essentielle ni son intérêt pratique pour un étudiant en BTS Comptabilité-Gestion dans le secteur du matériel agricole et de la location. Aucun fait supplémentaire ne peut être inventé à partir de ces seules données."
-    },
-    {
-      "title": "L’Ukraine craint une chute de ses exportations agricoles - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTdKQmd2RW5QVnNtVDcxN1l4eGtVdHdrTVRIbXVoZHI5TkdoSXlabGtIU1BkbWZBNFFoaTNISWJmMF9kWENQX3J4V2IweFNjbmVWSVZWRExXYTdzQ2pYaVprR2pRTE1JOVQwVWFBTDczMURzc25oNHRTUlNxTVpaQVVCTkFhejhhSHFWdkN0UmFmZEhVV1hHaFJxaUhvUGFORDE4SmhLVXVnRHhSXzQtWjA5WFhLd0lvekdSRDZfaWFxQdIBxwFBVV95cUxNSVNIZkRfQXl6cnhqbUc4eTZ2cVlfcFpZSUVlVDdlajJ1ZFRKTlF2TVBidVh1d2Q5NmU1b1FKaW5qanV4NzV2M1JRUExKWHZFRzBRQnhNaFR6eFR5VjRYakd0a0NZalRObXVHcWgwc1pZUzVoLTR1SGxRTmhrbUgwNEtGLVB6cHlMek5jdjlzN1ZRUlFONEllYkVxdzlQZE1JcDAyS2xUQ2Y5NndHeWpRVUhudkcwanBxU3BJU01vZXJFTVJ0S0pF?oc=5",
-      "description": "L’Ukraine craint une chute de ses exportations agricoles La France Agricole",
-      "source": "La France Agricole",
-      "published_at": "2026-12-07T12:33:00+00:00",
-      "category": "Secteur professionnel",
-      "summary": "L'actualité indique que l'Ukraine craint une baisse de ses exportations agricoles. Les informations fournies sont toutefois insuffisantes pour en expliquer les causes précises ou mesurer son impact direct. Pour un étudiant en BTS Comptabilité-Gestion dans le secteur du matériel agricole et de la location, cette information doit être surveillée car une baisse de l'activité agricole ukrainienne peut influencer les marchés mondiaux, la santé financière des clients du secteur et, par ricochet, leurs investissements en matériel ou en location."
-    },
-    {
-      "title": "Quel retour sur investissement pour un nouvel équipement d’élevage ? - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeTBGRTRkbEFtRmdFNUZfRVdsUG1FS2RCS1Y2NVhJSWgzZVVyb3BLT0ZQbjB0bEVTa19NUmk3cWRzVUZuS3d0Mi1wZklGRkZEemptME53d2J6cnpQSk9rWjd4UkQ3XzIxZGpDamVtVXZMREVsTFlzRC14Z3ZNSXhZUWh2OVpzMWF6dnFYdXUtU2kzczlvSnN3YmJnUWRlRkI3aFA0Yy1GVkVJa2FHQlZZUE1IXzNWdm81elBiVEYxR3Zwak5feWlzU1VLWFdud9IB0wFBVV95cUxOUmg0dkhGT0wwTWM1TzNUT0E2dkhuQWRKcVk5MWdXN0R1REJRRTRVQnh5TlVtVmVBcVhwUl9TY0JBbVdackhsN0kyVWljcS1Td2h4LXpFQ0VBUWhNbkVpU005VlMtOEJ1aGR3WU9JM1l6bjV3cUdib1Q1UUR4SUh2dllpMjFleGFaVDRPRjZpWWliUktBTk1vV0QyMFpFRWNPVzk1RU9BZ3lTM1NTMjlxYUNrLTlsYkZaQk9XbUxoNVJrcG94RENZUDJSV25JSEFDQ2c0?oc=5",
-      "description": "Quel retour sur investissement pour un nouvel équipement d’élevage ? La France Agricole",
-      "source": "La France Agricole",
-      "published_at": "2026-12-07T10:34:49+00:00",
-      "category": "Secteur professionnel",
-      "summary": ""
-    },
-    {
-      "title": "À Menton, un écrin pour les agrumes - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVd6TUhod0pUcWJaZ0ZsZ0hZb0liTFVWZ2xBcHhkaFNOQU9ER01jX3N4WDRaYmd2RDk1OHBXbWdDeHhFeU0wc1ZEQ1lvLWNzSjlLOW94clN0VzBHdkhvaHBLRHo3clJRc3hPX2RUemRQcVB5NE5hbEYwc2V0Wk00Zlh6NXhQU3puVE1TeTZQVWF5a2loMXN1UmFDSGtESVHSAaQBQVVfeXFMUHFRSXNSN2FCZXpYNUNiQlFwNnNpT0lOSDZwYi1qeDVHX2dFS2swUllVZHNHUEhkWFJjc1NhUXdST3VWS3ZEYXo0QzJnY0p4dUEzVXUteTBKd1VsZWJ0TXN3NUp2M2FGVEU3NHJjNy00U2VoaktNcFhrWnR2QW1MSTgwZDVuNGZLbDZ3M2lNR1pCWWZSeVNCM09WWjlmUU9EN19sbzc?oc=5",
-      "description": "À Menton, un écrin pour les agrumes La France Agricole",
-      "source": "La France Agricole",
-      "published_at": "2026-12-06T06:35:00+00:00",
-      "category": "Secteur professionnel",
-      "summary": "Les informations fournies sont insuffisantes pour rédiger un résumé utile, le titre et la description se limitant à évoquer un « écrin pour les agrumes » à Menton sans aucun lien explicite avec la comptabilité-gestion, le matériel agricole ou la location."
-    },
-    {
-      "title": "Repenser le risque en agriculture : les propositions de l'Iddri - Terre-net",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV01pTlJNcE9ONmRJOGplVzJEV09PcjIzQ2JlbldjbC1iMTlyUXZaTkR6ZEJXb21kV2RwY25uaEM3blZwMnAxcE1ycGtQTEhUYncxMExFZUhEMUhTMmJqdmt0dDdnQXZIVzJJVG01WXNhNDNjSEE4bHF3aWxGWjN6Z3pkMmNJSkhOVXhjVUljOWRYUGtHQmFvQmVOU2Jydk81YlEtSkVFV2tVYUFDeW42QkVFNUTSAboBQVVfeXFMTUhmU3NzcGZZR04xUGdRcDkybk1zODIwQlNQaUF3U0tKeFR2NFZDeXc3QjNWeXp3elFuaXduSzRZaHZzLV92MmxtbzhzbFdwRlJLVGtmVjJjMGhoV0h0SG1CQjd4cndjNjA1V2pnSHlNd1hLMk9BNS1vUXRyWUFnY0tYejlRV0NHMDNXZkZmbmEtTGxxdUNXWEJPVFNTSU9PRXVLUVFLOExXamhUblBzSUpSeTNIMnJOWDN3?oc=5",
-      "description": "Repenser le risque en agriculture : les propositions de l'Iddri Terre-net",
+      "title": "Agriculture régénératrice : Future Harvest passe à la pratique - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONXNUVjFjSjAzYzN4WmZQYlA1YmZkN0lBN093c1ZhWUk2SkhoaGFGRjR0SkxjZGxqTjlCVi0yRlozT3BfMmxNTE9xcFJkLU95S1NHbl9zMTl2UkhyMURvTTcxazNmalc4RjR5bGdYWFYyWS00Tml3QTljLVM4X1JSQ0c2MUdNM1VnYmNTalQ1THU0dC12c1BnTXN1a3JLNGlBM1Z4RjlBNXdudUpIWDI0ZlpLXzY1Q2hrT09zbnBQS3I3UdIBxwFBVV95cUxOUlVtNVBfX3MxM1Facy11REh2UUFRb1hya3JIeVdnN0UtYzlrTW9mZXpJWnNLTXN4T29mUHlqcWQtZF9jT2pzYkF4bFl0Wld5NHQwWllUd3ZkRGNvMGZJUWFJc0hKeldwczdqN21jSEVTZzI4Q3dBc1ZmV2duempjWE9wWlFYclFhYzN2R05WczNwN0lMc2gwSUoyRUdCdUZpMHJBbUpYTDRDYkh4OGd0LXQ2TGhYVUc1TjdsMGZJMHdJdzc4eUw4?oc=5",
+      "description": "Agriculture régénératrice : Future Harvest passe à la pratique Terre-net",
       "source": "Terre-net",
-      "published_at": "2026-12-04T17:16:51+00:00",
+      "published_at": "2026-12-14T16:21:00+00:00",
       "category": "Secteur professionnel",
-      "summary": "Les informations fournies dans le titre et la description sont insuffisantes pour résumer précisément l'actualité, se limitant à mentionner des propositions de l'Iddri sur le risque en agriculture sans en détailler le contenu. Par conséquent, il est impossible d'expliquer l'information essentielle et son intérêt pratique pour la gestion d'une entreprise de matériel agricole et de location sans inventer de faits."
+      "summary": "Les informations fournies sont insuffisantes pour rédiger un résumé détaillé, se limitant au fait que l'initiative \"Future Harvest\" passe à la pratique dans le domaine de l'agriculture régénératrice. Pour un étudiant en BTS Comptabilité-Gestion dans le secteur du matériel agricole et de la location, cette actualité pourrait potentiellement indiquer de nouvelles pratiques culturales nécessitant des investissements spécifiques en équipements ou en solutions de location adaptés. Toutefois, en l'absence de données chiffrées ou financières dans le texte, aucun impact de gestion précis ne peut être affirmé à ce stade."
     },
     {
-      "title": "La baisse de l’euro favorise les exportations européennes de céréales - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWN3dm0zZEJpQ0Frck0zZ0xnUFI3VWF1M29LYWItd3REcUg0WExWM2NGaFltZ0N1a0FWODNzcVJCVzJiQTdVRnp2bVpERXMxS3FSQnpDdWI3dEloaWY5XzRna2tQUjh4Yl82dG9wS0VmTUdrZ2RlT09sa3piUGdlck1aMks0VUluaGNoTGJLT1Z1cHl2cXFuV2xSSlVIWS1nZXI2cDRkbXZIVUtrTWktbjlOTzViQVc1VlNyY25tdnlFU2JUSGFobjh2UHhoMFg4UV9J0gHYAUFVX3lxTE5LQU1fTU5TTzU2UmJHemlJWXhWNVpqbUVpSmFNOUNTa2RPd3ZZTUNjeHZBVzlWX0pPQkFwNTV1bUJER0VCM1dLQTFyM090b3NXLUN1bWotZ1hfQzNhNU8zNFlOaXkzTG00RUVoVW10UHRKUE9BZzc1ZXluc0ZuU0NsTjlZQl82WVBMbndXRV9YczNpdjFIa0NoUzlsaUY1YVhka20xT2xsSXpPQnJQdVVrVmY0bjgzeUJfbTlQQmNVTjhHX2piOFVaOF9wUXpKQnpJam93djByOA?oc=5",
-      "description": "La baisse de l’euro favorise les exportations européennes de céréales La France Agricole",
+      "title": "Le marché de l’orge fourragère sous la menace australienne - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNDVXSE9YQXBqWnBubkxheXQ4ME5LLXFiTDdpVzRvUi1JRG1ZUklnMWhJV09nem5pRTNvYTE5Y2ZnWEhFQk85Z3BoNVdkTXVxOE53amVMZW1NUlJ6c0hOT3BLdTlxUFBCNXd5VlJJZGhsbm1jQ3Z0andLU3JndlI0YTZPNHFKWjJrc25kN3RQV3QtNDhLR3NkNHY3UWJ4ZUIxQXpXLWZCZVhGR3dURXNIZkJjRzlyN2MwOGY2cHItTmR6UEtX0gHKAUFVX3lxTFBrV1VlTVMtTHpXVVFjR2NjNEpIeVI3QjA1cFVEanItZ2NiZEZqOW8tN05PMWxfeGRTdnRxaGVqYkMtcURkU1VBUWVQWmFhbi1ZSndBemxYa0lwYllMcmZlNDFHZDNPU25WOG1Yc0R2aWFZWUVEX3R3RFFhT05CNVVRc2x3RmJ5dVp1a21oZjYwd01TeWZGOFkzbDZQUVBFcGFvZFhqZzk1YWlycHlrYTVNT2dUVkp5VHFtVWM2YVZFVmVDbkFKQ0Z3Mnc?oc=5",
+      "description": "Le marché de l’orge fourragère sous la menace australienne La France Agricole",
       "source": "La France Agricole",
-      "published_at": "2026-12-04T15:03:00+00:00",
+      "published_at": "2026-12-11T17:43:01+00:00",
       "category": "Secteur professionnel",
-      "summary": "L'actualité indique que la baisse de l'"
+      "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé détaillé, se limitant uniquement au titre et à la description qui indiquent que le marché français de l'orge fourragère fait face à une menace venue d'Australie. Pour un étudiant en BTS Comptabilité-Gestion dans le secteur agricole, cette actualité signale un risque potentiel sur les volumes, les prix et la concurrence internationale, ce qui pourrait impacter la situation financière et commerciale des clients ou partenaires de l'entreprise. Il conviendra de surveiller l'évolution de ce dossier pour analyser l'impact concret sur la chaîne d'approvisionnement et la rentabilité du secteur."
     },
     {
-      "title": "Annie Genevard évoque les fiertés de son mandat à l'Agriculture - Terre-net",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUFNjVkF5Zk9kTXAxUVlkSkxtMkVpMXBhcFpDX0kwU3Y3YmdhQ2cyRHczb3hNYlQwMHExZ0pOdlpWNEVqcF9PaG9ra2hKYUs5QWI4bUM3NGlVU0xGOVRyenk5bEFTRGxKSDFkeHpoaVBXRnBJZGt6bzZITDc5Q2YzaHo1V0J3R0R2M3lIMUlfV0EyN000YlBoLVFaazduRFRzV19BX3dwdjlUUGY1UmRwRmN6UG5ma3ZZNnFjN0lwdTNXUThjUDNDcHJFZFZSOWN0dkppOFMyQ28wX1pmUVHSAeMBQVVfeXFMTU1DWnM4Y3NaUDJ2T2d0V3FQLTktN2FwSldQNGZfNXhjMC1xVXZfczZSenE2UHRQWk1aQTl3dUZZWnFTSFpIVTJzazgwdzRpM1VxLVpCNGxvM2xURVVhNndQTGZoQmRHWHYyLWZvNFdpM1JPWWw0LVMxUWpwS2VwVV9HeUZHUUo3SkF0WmppVk1Zc3cwclF6U1l2Qlpqb25LZWtpV09iZy1nTkxEaEdZdnlYMmxud3lPMnNEMUJLSHJCMjNIcElCSV9Icnd6NllfdUhwcHExemc4bnNZckJ0Q1dNT1E?oc=5",
-      "description": "Annie Genevard évoque les fiertés de son mandat à l'Agriculture Terre-net",
+      "title": "L’USDA revoit à la baisse les exportations américaines de maïs - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYV9wVFVJVklVNURmV0gxVVZfa3FXY1BmMjZaU0Z2bmRKdmlDYmVwRWw5dmxtYU9kWXAtTmxXUGYyM1MyNjNsUWdJUzZKWFdsSlZITjVrdEJ6bHF3T3ZNeGRLWEZQUTZEdWt0cW1FNk5BYi02NXZEbnRGU01EVTdva3VkRXFncHRHYXdWUDRFS3RDS0t5Z1hzdWhweW9uVGd5aHlSbmpqVHZuR1NJZ1ZJb2Z1MnpxSDI5RlIyUDhLRldnQWVyeC13WWNn0gHPAUFVX3lxTE01WFVuVmtZTGtteWhTc1hKa0RDYXk5dzFxTEtYM1ZZVVRZdm5zRzhMdDVWNXRFSUtpSG4zR3Y0c3lsVnZacHE2Z2FPS0o2R3dzcG0yTXcyTllfN1pGcDlGZEQzRy0tMmVTaFJQYWlHb2MyYnJpUy1ETjktVlJjWUR3VWhKSUVQYXJrZjk0ZXVNRXB1ZnNMdmtxOWFvQXVTVEFtX0xCbzhaZm00UFlaRVFLbmdmUXlWcWNnVFptN2UwdzNjeWFtbWFxdnZXcThUMA?oc=5",
+      "description": "L’USDA revoit à la baisse les exportations américaines de maïs La France Agricole",
+      "source": "La France Agricole",
+      "published_at": "2026-12-11T08:02:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": "L'USDA a révisé à la baisse ses prévisions concernant les exportations américaines de maïs. Les informations fournies sont toutefois insuffisantes pour en mesurer l'impact direct. Cette actualité offre un indicateur à suivre pour analyser les tendances du marché agricole mondial, qui peuvent influencer l'économie du secteur et l'activité des clients en matériel agricole."
+    },
+    {
+      "title": "L’État menace l’habilitation à immatriculer de 60 % des concessions - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVm9SeU1jMy03S1JVd2VvRjBFcDBFbWJqMzJ6aUZHZmE2bnpLSGpoNGI5bnNlMUl5SU9XUUxnYlhxaUFtZ25Vd1BjOExXV3loYnFmNkVZemRBUEMzaGR4N1BXenQ2Z0ZPZ2VWNXdSQkdvcU9LNEdhQ0t1bW5LY2F3NFNQUkw0dHlBcXNIajl5N3duXzFrVW4zRElUWWJNai1uQ0xzYktKcHhtbWdxN1FCbmZyRHBqUHVkT25wS1djQU1aSmV3MXFnTFJnWHo4NVFBaXfSAdcBQVVfeXFMT05XMUxyNUFFdlpwcl9tdDdxTU5YeVpZVTZLNU5vbEV0ajhJME50amNUTE1adjUxUHh0QV90Y192QzBMQlpYTzExZWJSNUlQNmJfanJpM3RiVWxEbldNdEtjN1hiTEt5ejBZUk1EOGJwMzhfRjhKblY1cWdwOWhvVVJRTXB1UW5KOC1mX0tUOTc5TTc4aTRZQ3NWNURnTjFIbE8tbzhtM003Ylp4N2k5OFpmNTJjbDNzSjI2MXN2V0lOSm55QWN5dHR5MDZWLTd2TWlpZkdDcGs?oc=5",
+      "description": "L’État menace l’habilitation à immatriculer de 60 % des concessions Terre-net",
       "source": "Terre-net",
-      "published_at": "2026-12-04T13:30:00+00:00",
+      "published_at": "2026-12-10T16:16:00+00:00",
       "category": "Secteur professionnel",
-      "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé précis, la description se limitant à répéter le titre sans apporter de détails concrets sur les sujets abordés par Annie Genevard. Par conséquent, il est impossible d'en dégager l'information essentielle ni l'intérêt pratique pour un étudiant en BTS Comptabilité-Gestion dans le secteur du matériel agricole et de la location."
+      "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé détaillé, le texte se limitant à répéter le titre. On apprend néanmoins que l'État menace de retirer l'habilitation à immatriculer des véhicules à 60 % des concessions. Pour un étudiant en BTS CG dans la location et le matériel agricole, cette situation pourrait impacter la gestion administrative des parcs de machines et la relation client si les concessions perdaient cette prérogative."
     },
     {
-      "title": "« Le bilan européen du maïs est tendu, mais les disponibilités mondiales plutôt bonnes » - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2dtenRnWjZlRTBrWm9WdWRRYVRtYVNNUW1JejVQQjlOcjNIejlhRWYtUGhjT1NuYkg0d3lyUUJPMWNndUlLRlg3TE9PYnF0QmNlenI0OTFpX3RsV1RaUHphMlJRWFphUGtWaFRFdm1MbDFrUE41M1U3eHJhdnhpcWhfdUVtd2EzTWNxcVJjWmhBSjNUSHROSDFoeWtkZmJkMUE1clZYM0FuLUwtMlR4b043WFJWUnp3T1E4elh0ZTJ5LTlhbGFDa0N4Z01fYU5PazJaMWp4TEhPSlFISjhJSGdn0gHnAUFVX3lxTFBlSHBUbTNpOUpNUUJ3RkJta0hsQzROblY2dWNNWlpxdmFsOWFEaFkyX0V1eDBkM0MyaFBaOGdKbkdZaklxYnc5QXdSVjdvcmM3WEF1djNFdXJSTWt2Znc1YjZ4Z01TaGZFNmV1QXFoRUYyN0gwQTkzVUpWTlYzLUtQdXMxWXRkbEE0MmV6VHZZSTRqTm1EU3h0NnpxVzYtR2I4MUJRSkdVNllQZldldUdZaFdodEZQSHo0RXdQVk5ycTJuVF9JbWJ6SnE1ZDFBOFI0OTBXc3hENmZLenF6b0FQdTY3am5EZw?oc=5",
-      "description": "« Le bilan européen du maïs est tendu, mais les disponibilités mondiales plutôt bonnes » La France Agricole",
+      "title": "Dégâts de gibier : le torchon brûle à nouveau avec les chasseurs - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDNCcEVGdmt1dTV3VEplZzQ5bHpCVm9mVVVfS0lwV1B5S3A0NkowamxhejEyU3VKajBwbmtfNGZZU1FrZnJxbUVEOHpOeXdrSVlITlJJQ0cwMVU4dnlwbGR6aG5hNldJV09nV0s5anhPOE02U2RaNFBHVm9zcXhKMkFmUVd2dFQtMlVFM2N3VVZtUFZDdFdlejNZWWdMcU9lQTJvT2NiTTFwaXJDVE5hVElfRWFCYWVHZ3NKcFYybmZiclRmb0HSAcsBQVVfeXFMTVhRcElaanRYMGVVOVFKSTBTRzVvRUNFeGNqb1BxaEY1c1ZCUzA4dEN6NVZkZjlfblhReEVCMl9Hc0JoT2dxUXVSdjZ4bTZyNFVSTktUdDZ0eTZNclZlSXMxdXVUYVdTS2ZtT1NYUHlmVGFtYmlXNWtKSVZub1o1ZTZJbHV2bGtmcFlfbE9sVlN1R21MVlk3dFp1dU12YmtRaDdPT1ozQUJGVW1WakNXU05jNW93RDlyU3ZBUUYzc2pUaU1tOFhwYnQzbUk?oc=5",
+      "description": "Dégâts de gibier : le torchon brûle à nouveau avec les chasseurs La France Agricole",
       "source": "La France Agricole",
-      "published_at": "2026-12-03T11:03:00+00:00",
+      "published_at": "2026-12-10T10:32:00+00:00",
       "category": "Secteur professionnel",
-      "summary": ""
+      "summary": "Les informations fournies sont insuffisantes pour rédiger un résumé détaillé, le texte se limitant au titre et à une description identique évoquant des tensions persistantes entre le monde agricole et les chasseurs au sujet des dégâts de gibier. Pour un étudiant en BTS Comptabilité-Gestion dans le secteur agricole, ce sujet peut potentiellement impacter la gestion des risques et les charges d'exploitation des clients agriculteurs, mais aucun fait précis (chiffres, mesures financières ou impacts comptables) n'est mentionné dans la source."
     },
     {
-      "title": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX1daNktZRWQ2R0ZQdWI2WFdQSlI5aXdyZnpiRHdsMmRFcW1qclpjU0tZak9oY3ZjZE8wWEd2U0UxM2tkWU0xaW9LY0dSVXBQWUNkNjZGTW9xZ3JHSkNydWd6Vm9TUG0yYW4wbzVkWW5WMEVSWVJRcnp5dUJYb0NwZmRuZEZXSEhVZjNMdzc4NGFwb3U0bTZ0Z2RCaldqUUVWOE1PN3FycjJjdWxndThkWFhzeWNXeVpEdXdKN1BkcmI4SFd5bGpablhjSUh1MlpTWWN0b0VkdFFTZjTSAeABQVVfeXFMT3A3M3dlX0ZDb2VoaWRXVmZqUzhWazVkNDJRcFd0dUc4eEJZWHlBMUZuUl91SkZPcDFONjJrZ25MVGZDc2QxeXVsd3VHRnIxQVVreDV5T3JVN3dtZ09ob0NfaDZyc1ViZTZVSEpiNXlqNXlCRjdLWTJFOUctZHFjTkw0bVFvVU0yWUZyUHpTazR1T3J6bm9sZ2lGRUpMeWNnUFRlYWJNUnRHdXZKY29RMHBZRUhQR1FIa3luVDdJWmNPbWM5c2IzSkNISmZtem1ncTZVQk9KWGcwSGdWUE9MZ24?oc=5",
-      "description": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire La France Agricole",
+      "title": "Dégâts de sangliers : un éleveur dénonce les chasses privées à l’abandon - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbmU5VGZZaktmdlozVGlTNGlpRHF3VE0wem1DWGJoUncyUnpzajlqRXQ0dDFxaHI4bDA0WlVYU0YycUhQQ2tVWkkwM3VOTVlqaDRZaUM2aDJlWGJEd0NNZ2ZnV0hUTnFOTUZseTM0TUlROXdyanZoclpJUEtBUHFpelZqOEZtdnlSY2JZdFFUbUEyLWlMdkdyNWpQdElfdTR6bWZEMnVVOEhKZHJrNXVTTG5CakJWWGtDT1RydERra0Q4MWVCYUNlWHQ5TmNjWHFieU90V9IB2gFBVV95cUxQNjhUM2xRMjVrOHpFc19nMFVDd3F1bHVvRWRIYmducHpzclRnbUJPYll1WDJEclhMeXRlLWgzMVVtcXFIR1k4UTBHUUpJSldzblZIR3hJMEZXVEZ3aU1LeFdiTjZiWWJBT01sakVYOVpXcTFuS3ZjbmpySzBZQ2RWWXZEQTVZUDRQT3ktMUk2ZjctYzFsWnRMTUxkZWZWWEVfRjlrR1FLTk04bVpjYVpRZW5vVGJDcXlha19oQlc2RnRHc3M4VklFT01sZ1pveUtxYlloY3JNMjFUZw?oc=5",
+      "description": "Dégâts de sangliers : un éleveur dénonce les chasses privées à l’abandon La France Agricole",
       "source": "La France Agricole",
-      "published_at": "2026-12-03T06:33:00+00:00",
+      "published_at": "2026-12-09T12:33:54+00:00",
       "category": "Secteur professionnel",
-      "summary": ""
+      "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé complet, le texte se limitant à un titre et une description identiques évoquant un éleveur qui dénonce des chasses privées à l'abandon responsables de dégâts de sangliers. En tant qu'étudiant en BTS CG dans le secteur agricole, il est important de noter ce risque potentiel pour la trésorerie et la gestion des exploitations clientes, mais aucun chiffre ni impact comptable précis n'est mentionné dans la source."
     },
     {
-      "title": "Les agriculteurs veulent peser dans les négociations commerciales - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVUU4MC1BS1pzamFJWGVNQkd2VG1DaU03ZWNIblBlOUZsWWI1emVkY3FuOFlmSkMweERjWjJEbndTV3pSRW1ZUF9pZjBPSEVObjNlZ2VQaURlNW5pVlI5d005bEJzMW9xWEtvTWZTaFdFTDZBNTlqZ0psQU1iVXAxLWh3MW4yaEpDbzNLT1daeXlwYVFkSFVpdVpJbThqTmxscHRaLVVEdTkwbHNYTjBxT1JkZDc4aFlhNVR3eUI0YThUUlR5enRCbkRkaURHSEZIM2tnM9IB2gFBVV95cUxNcmhvazZCZVZ4SFRUSG10WENWaU1aMWliN2R0X0ZQRDVGMk5JNEdDMlZmWS1CYUhqTmx1SHVfUmwzN2pIR2VGd1lzVXdaRkd2TFZhM3V1aEh1bWtHNkIzRmNtWmc0ejdCWmZ4YTRYVUlIQ3ZnYjRnOVNfYnJNN1gzLW9YY3p4b3U0S1dWN3p4ZmYzUHVTUjdxaV9VQ2ZQWG1DVlhKa1gyamhiZjEyb3lCWFVvOU44ZWRlaXJ2eWxYQnNXT0tfRWpaV3FObE1Wa3dTNERmbzZsR3d3dw?oc=5",
-      "description": "Les agriculteurs veulent peser dans les négociations commerciales La France Agricole",
+      "title": "Les cours des céréales se replient avec l’arrivée des récoltes de l’hémisphère Sud - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN0w5djI3QWphM2J0NTBYcG9YSG9ENS01S3JnNUxwRlpCVFdnUEpxbThKc25PZjJmVFFoTFMyT2NLQzJtR3kzNEktUkhUd2RfTldwOWhPQklkeFpKVEthQ1EzUG11QTNCcFN0U2lmU0NPZ3NUaTBIVzJMOFA2VHBwcndTT2s1dDFmQkNlYllUZkUyb3dpckhlUkFTemhSZTV1WFFsaFoxWGZHZ18xN05YbTRUSnJDZGVWVmk3cHB4ZklVVThDb0xpU3VHcFNlRjNnTWMyaTZJaVFwOVVLX1BsLV9n0gHnAUFVX3lxTE5jQmZFbGFkc1Q1ZHR4Tml6ckE3N21jaWswZHktakZYQkpqMkF6dDVFQ1pEMEtyeDBRMFZwbmZudGlySHdxaGxidkNXNGhqbjZkM1QxNnZLZGY2UVRtaWpUQmUwRE40R3JOYXp1X3BHdXU2NGoxMEpVVjhaNlVQREdEdmVBTm1oYWJVc2FQVEJzM1VSclh0Y2ZFSXBScE5JMXF4SXlLNG5GQTFfZ3NEQ0ZNOEtYcUN6cWN6VFlVaEhDOWxucmVNbEtDTXNTY0ZuSzdxalR5djNJLU9OVVBXbXYyQkFtT0ZxNA?oc=5",
+      "description": "Les cours des céréales se replient avec l’arrivée des récoltes de l’hémisphère Sud La France Agricole",
       "source": "La France Agricole",
-      "published_at": "2026-12-01T15:04:00+00:00",
+      "published_at": "2026-12-08T23:12:57+00:00",
       "category": "Secteur professionnel",
       "summary": ""
     },
@@ -116,7 +89,7 @@
       "source": "Studyrama.com",
       "published_at": "2026-11-19T08:56:24+00:00",
       "category": "BTS Comptabilité-Gestion",
-      "summary": ""
+      "summary": "L'actualité fournie évoque les disparités et les contrastes marqués entre les différentes filières en alternance, allant de secteurs saturés comme le montage vidéo à des domaines délaissés comme la boucherie. Cependant, les informations fournies sont insuffisantes pour en tirer un intérêt pratique direct ou un lien précis avec la gestion, la comptabilité ou le secteur du matériel agricole."
     },
     {
       "title": "Deutz-Fahr frappe fort avec les tracteurs Series 6K, 7 et 8 - Terre-net",
@@ -146,10 +119,10 @@
       "summary": "Les informations fournies dans le titre et la description sont insuffisantes pour résumer précisément l'actualité, se limitant à poser la question des suites d'une demande de remboursement de crédit de TVA sur le site impots.gouv.fr. Dans le cadre de la gestion comptable d'une entreprise de négoce et de location de matériel agricole, cette thématique concerne directement le suivi de la trésorerie et les relations avec l'administration fiscale. Aucun fait précis ni procédure concrétant l'intérêt pratique n'étant mentionné dans le texte fourni, il convient de consulter directement la source officielle pour obtenir le détail des délais et des contrôles associés."
     },
     {
-      "title": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md - Impots.gouv.fr",
+      "title": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemc4UGxpNHp5VFdMZHFBSlhTMkhtbGFqZDFxTG1xMzJxQUdRckRGcG9Fa05iSFpLV2wxUkZFa0ZDVlJreEZxMzFJYVotMG1EeFdTb0Z2OWEwbW9WV01SQ0V2d2JZNVh1LV9MdzFWQzh3VGlIMWJWeG1kOU5wZWJDOFk4OEdOVzFXMGh0dmVDNUl4WHZRRU8zOVdMYlBLTTRwcncyODBROFFCbU5xU3pwUWtUQmJDQ0lwVVhNeFhn?oc=5",
-      "description": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md Impots.gouv.fr",
-      "source": "Impots.gouv.fr",
+      "description": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md impots.gouv.fr",
+      "source": "impots.gouv.fr",
       "published_at": "2026-10-13T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": "La DGFiP a publié une étude évaluant à 6 milliards d'euros le manque à gagner en matière d'impôt sur les sociétés, en se basant sur les données des contrôles fiscaux menés entre 2015 et 2019. Pour un étudiant en BTS CG, cette analyse offre un éclairage précieux sur l'évaluation de la fraude fiscale et l'impact des redressements sur les finances publiques. Ce type de ressource permet de mieux comprendre les enjeux du contrôle fiscal en entreprise."
@@ -191,22 +164,13 @@
       "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé complet, puisque la description se limite à répéter le titre sans donner de détails sur les gagnants. \n\nCependant, l'actualité annonce que le Sommet de l'élevage a dévoilé les lauréats des Sommets d'or 2026. Pour un étudiant en BTS CG dans la location et le matériel agricole, suivre ces innovations primées présente un intérêt pratique pour identifier les tendances du marché, anticiper les besoins en investissement des clients et comprendre l'évolution du matériel susceptible d'entrer dans le parc locatif."
     },
     {
-      "title": "Arrivée de l'IA : l'ESIS lance un Nouveau Mastère en alternance pour intégrer l'IA dans le cinéma - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzlDV0FPMHZpakEzU1FpX2FRU0VneU9zM3NTYk5nVEVYa1lfZ2RXYnRCSnJ0bVBYNndGS1FLeWI3UHM5OGJUbnVzNkVnd2FSRDgtVlFMdGpWWnZSS2EyOUlQcHFCaG85OFdMVDdpZUpmNmJyMFZBamZ1RGR1bUhRRUhxQ1dhWmxrdWtxUmFrb3NHQkVDMHcxM3psSFRuel9fMC1Rd2NRUWZ3MnhfMTFOYUwtSGU?oc=5",
-      "description": "Arrivée de l'IA : l'ESIS lance un Nouveau Mastère en alternance pour intégrer l'IA dans le cinéma Studyrama.com",
-      "source": "Studyrama.com",
-      "published_at": "2026-06-18T07:00:00+00:00",
-      "category": "BTS Comptabilité-Gestion",
-      "summary": "Les informations fournies sont insuffisantes pour établir un lien direct avec le secteur du matériel agricole, de la location ou la comptabilité-gestion. Le titre et la description annoncent uniquement le lancement par l'ESIS d'un nouveau Mastère en alternance dédié à l'intégration de l'intelligence artificielle dans le cinéma."
-    },
-    {
       "title": "Maroquinerie : un nouveau Brevet National des Métiers d’Art ouvrira à la rentrée 2026 - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVdkZUdOVmRVUFA3eXNkemJoNGU1cThjM3A1V01QUlMtbGktTGxfRkRhSmp1RGJtUnowM0R5SWhpWWljbFJ2RllDSWpHTGptU2Y0VTZVd2VpRGxBOEs1V2k1UHVDSFhCUG80ZUlKeTBDNkctYkNXOG1Pc2VEZlNiME03czBZdE5uQjBpQ2MxVkE?oc=5",
       "description": "Maroquinerie : un nouveau Brevet National des Métiers d’Art ouvrira à la rentrée 2026 Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2026-06-12T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
-      "summary": ""
+      "summary": "Les informations fournies sont insuffisantes pour rédiger un résumé adapté au secteur du matériel agricole et de la location. Le titre et la description annoncent uniquement l'ouverture d'un nouveau Brevet National des Métiers d'Art en maroquinerie pour la rentrée 2026. Aucun lien avec la comptabilité-gestion ou le secteur agricole n'est mentionné dans les éléments fournis."
     },
     {
       "title": "BOFiP BOI-TVA-LIQ-30-20-97 - 10/06/2026 - impots.gouv.fr",
@@ -227,6 +191,15 @@
       "summary": "Les informations fournies sont actuellement insuffisantes pour rédiger un résumé détaillé, se limitant au constat que le secteur du machinisme agricole français traverse une crise persistante. Pour un étudiant en BTS Comptabilité-Gestion dans la location de matériel agricole, cette alerte souligne la nécessité de surveiller de près la trésorerie, les impayés et la rotation des stocks. Elle invite à la prudence dans la gestion financière et l'analyse des risques clients liés à ce secteur en difficulté."
     },
     {
+      "title": "Brochure Pratique 2026 - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0QtODlIMzJUeWdvM2dtcWlMWW9HTkNaWVRPTG96eEgzOVVNMldWS3VJaURhN1dIZ1RRYXZGeWYxQXdobXpsZ0h6c2g0cktRTHZqRjJ0cloxbF9lVHZRMjJ4bFNsOXhYakxBMkU5OGZ0TnpyaDVQc0oxbThXdmc5VGlsSTlqb2VIZGVv?oc=5",
+      "description": "Brochure Pratique 2026 impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2026-04-09T09:03:34+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
       "title": "Examen de conformité fiscale à la loupe : l'enquête 2026 révèle une adoption en hausse et une satisfaction durable - Compta Online",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfa29rbFpiOFB5ZDFfNGZ4b2pHVFlwYWhucER5bVZnWlJRLUZIMzlaUjBScVBDdXVQQU9GdjB4SXlrR3llU1hrRnFlQlRMbm1tTUNiSGp1TTlVb1B1TW9Xb0hUZ1EzRGllUDBVMnNNaldyQ2M?oc=5",
       "description": "Examen de conformité fiscale à la loupe : l'enquête 2026 révèle une adoption en hausse et une satisfaction durable Compta Online",
@@ -236,21 +209,21 @@
       "summary": "L'enquête 2026 sur l'Examen de conformité fiscale (ECF), relayée par Compta Online, révèle une adoption en hausse ainsi qu'une satisfaction durable de ce dispositif. Pour un étudiant en BTS Comptabilité-Gestion, cette actualité souligne l'importance croissante de la sécurisation fiscale des entreprises. Les informations fournies étant toutefois très succinctes, elles ne permettent pas d'analyser les impacts spécifiques de cet examen sur le secteur particulier du matériel agricole et de la location."
     },
     {
-      "title": "Concours général agricole 2026 : 48 médailles pour les agneaux et fromages de brebis - reussir.fr",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ190LXFCMGNuT3A3T2NDdFlPMlNqbGJ6WUZQVnR3V2d5V3hYaXJEaFBrb1pZTmtjUkhwZEw0b1Y2ME5kU3FxWTF4bXRfZnZqUFE5QVFCVUtLZjZITHhhUmJaXzgtTzRHM1ZKQTQzLWxtTWJSRFBwcjItTnI1VmRHb0VQZmxodm1zMjFXQWJDVEFmMVJIazdQTjZrbXU5N1JJUkFTMG5MaGoxalBpY2pDcmZUVkM?oc=5",
-      "description": "Concours général agricole 2026 : 48 médailles pour les agneaux et fromages de brebis reussir.fr",
-      "source": "reussir.fr",
-      "published_at": "2026-02-24T08:00:00+00:00",
-      "category": "Secteur professionnel",
+      "title": "Je suis frontalier franco-suisse - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVXRaQVB3aVplV1RoUzV0c0Y0ZmF2SWlvR09FUjFESGExV1JGTWtUMnFYTkhJbWF4YmhnQ0JZNVd0SWMySWRsaHlTOG5ocGdLQWtrTERWYk5WWXp4TThXSGV3cHBvZU5Ja05aRFZVMnVCRTZHeXFFYTE3ODYxdjNPRl9seUpwdF9uRGtUbU5R?oc=5",
+      "description": "Je suis frontalier franco-suisse impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2026-03-09T07:00:00+00:00",
+      "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
-      "title": "« Trop belle pour être vraie » : jeunes diplômés ciblés par des fausses offres d'emploi, voici comment éviter l’arnaque - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZmpKcjVnTHR3ajlKZkd0NFdYeGstUnZURTV1QXBZMGJzRjdZTTktSDRxbGNGMWhWaFAySHF6SEVmSlNZX0NHV2VfTDV0cjFtWTNETXVWbGFWUnVwMDdKRXl1QnNtZ2FsSXczRnNTNjlwOVVUS2ZRb3RRWlVSaUdlOEJ5dU1tVG9xQU91TVg3bko5cWdNanBrcFVRMm5OZUNKTFhPbUpHTTM3TlZzWHVNaE5pbDdybjctclJxOEdTZ0pNQQ?oc=5",
-      "description": "« Trop belle pour être vraie » : jeunes diplômés ciblés par des fausses offres d'emploi, voici comment éviter l’arnaque Studyrama.com",
-      "source": "Studyrama.com",
-      "published_at": "2026-02-20T08:00:00+00:00",
-      "category": "BTS Comptabilité-Gestion",
+      "title": "Anticiper la disparition de foncier agricole à cause de la montée du niveau de la mer - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcHBxdHRZbWdZWGU5dlZFQWM2dl9QR0R0UXVDS2RuckJEbHlvNHowSTJpNWtRbXdjbThfVzNWamdEMzNnVEpQMzdRVGlhaGdXaFk3Zk5NZXlHZlNHbDJ5ZDlxb3BjclJrOVpPRDF4UE93ZUlKVXJoRk9sdy1iMURoMVNyclNvdV9NMnJobjNtVE4zNmNHVHVjbUpndEItS2dzcFBjZFRsVHU1d2FhMlloczdXTXrSAboBQVVfeXFMT0RjWS1mY2JjSU9uTTBDejFVTEoyWFR4dGdLRUhLdWY1WVJMNGlsQzE5Y1lVZkd0cHBzejJ4cFROa2dRUTBleEQ4Z2VBSG9YcklJQkJ5R0w2ZDJVYVNxbjRZUWd1UXk1cTloRWs5RHNOTmhLY2dfUTBWYzJyeG04ZllkUWNnekFLZFZyalVhTU5BQmktUFE0N0c4N1o2TnpmZlFCZWU1WjhhOGxrZzhaNjduZE04R3BiNXRB?oc=5",
+      "description": "Anticiper la disparition de foncier agricole à cause de la montée du niveau de la mer Terre-net",
+      "source": "Terre-net",
+      "published_at": "2026-03-02T08:00:00+00:00",
+      "category": "Secteur professionnel",
       "summary": ""
     },
     {
@@ -326,21 +299,21 @@
       "summary": ""
     },
     {
-      "title": "Formations pour devenir technicien qualité en agroalimentaire - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0ZyRTd4c0JsNl9DaDhHcHNwS0ZCOV9sNzROQUFKMFhralNPalZqRVg0WXBBNzhVbHFNWlFSOVctYVM1ejY1TmhvaTlJZ0NkbmtQTERvNXpMbGxZYTFLQ21TVWU4ME9ETDFWYmJFb3BNSnNqVWExeEZ4M1NYREczV1cwWWNfOHRTOFJzZTZuRWQ?oc=5",
-      "description": "Formations pour devenir technicien qualité en agroalimentaire Studyrama.com",
+      "title": "Formations pour devenir soudeur - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aZkRZSVNvVHJuVjRUdjhkaHU1emFpVlk1SXFXaVowRXlXOG5mNldUdFg3T1N4NHlWMXVqM0JWU1QwQXJnaTdpcWpYSDJ6OE0wTDh1a1ZuQW9NRnk2dUtpaGVUek9RTDZtM0t5UU1vRVpoSlpZSGNlUnJB?oc=5",
+      "description": "Formations pour devenir soudeur Studyrama.com",
       "source": "Studyrama.com",
-      "published_at": "2025-11-08T14:14:12+00:00",
+      "published_at": "2025-11-08T11:31:35+00:00",
       "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
     {
-      "title": "Facturation électronique : je suis une société civile immobilière (SCI) - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ2ZWOFVfTDBHa250N1lfM2cwLVhTY3o0MDZYc1Q3Y2s2cmdjREVSUFpsZmZDalZaTllNOHFjc0JTZUt6UFJVdU5BMHB3eFdmUEh0NkxzRXl0SnRXelFOWm1sNmQ3bVVaSHItMjgxZmk5cmlzb0diMWoxNXh6b1hNZWh1OUk2NzBXbnlSSW1BYmtvdEV5VEJTUzNHRkNrblB2RUItS1lYSVBOU3ZCbE9vX0hNbnhUYmhjV3NIRWhrc3YwTUc5d1diSG92WEVna0RVQUh0T0hPRFVhUU8xRi1pSGN3?oc=5",
-      "description": "Facturation électronique : je suis une société civile immobilière (SCI) impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2025-09-03T14:28:23+00:00",
-      "category": "Comptabilité & fiscalité",
+      "title": "Examen de conformité fiscale : 5 erreurs à éviter en cabinet - Compta Online",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWUUl2aDJmRjRwYWhCNkRCYVByRkJ1eU9rNVpVbXZOd3JqTzZRbllkNnkyN3VacjNkb1RmUHNHT28tdzlvR1FGYkFlZUlDLTlvU2VOMXdialcyU2preXh1WFBTcmZMWURGTW5Fc2dGSUd0LWM?oc=5",
+      "description": "Examen de conformité fiscale : 5 erreurs à éviter en cabinet Compta Online",
+      "source": "Compta Online",
+      "published_at": "2025-09-29T07:00:00+00:00",
+      "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
     {
@@ -434,11 +407,11 @@
       "summary": ""
     },
     {
-      "title": "Epreuve de Culture générale et expression du BTS : réussir le corpus et l’essai argumentatif - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcW1aal9yeVBZbEo1RnV2Z0E4LUJTbVh2OGFWbTVBZ1RFVEZuRzN1d3BCSzkwNHBUdTJyN0x2RmZoMlhvSHFyQkswcjVqTjR6emZmUDhZUS05UHc5REJMck01LURSRS1aYmJZMXZoMjhMV0hBcXJCbVliMzBCM2xlLWJMaENsUHp0ZGpHeDFhT2dhV1FVN1dOS3Rhd20zS0FE?oc=5",
-      "description": "Epreuve de Culture générale et expression du BTS : réussir le corpus et l’essai argumentatif Studyrama.com",
-      "source": "Studyrama.com",
-      "published_at": "2025-04-09T07:00:00+00:00",
+      "title": "Logement des jeunes : comment l’alternance aide à quitter le cocon familial plus tôt - Studyrama Logement",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHpQLVgybVRjY1FwbFJWZ3lhQl9FTWJHYzBkLW5iVEE5dGhlcU9VYzFJdkZUci1tNnpuQk1BTC1idC14Rk9uanBlUmVFcktBR2FUcmFoSjRqQkZSOHRyeDNzRUdDTUl3RlJMVGJTem9id0pVMGt0aV9tRTk2UURGU19wN3M5TDQ2c3B2d3hGbHRxRThwMFYzZElFVHAtWnZlNUFkbE1kcE1VTVJiU04wX1U1TzlmWF83S0N4UkFsTDhaNFN6cmp0OHNrQ1R6dDg?oc=5",
+      "description": "Logement des jeunes : comment l’alternance aide à quitter le cocon familial plus tôt Studyrama Logement",
+      "source": "Studyrama Logement",
+      "published_at": "2025-04-04T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
@@ -468,15 +441,6 @@
       "published_at": "2025-02-26T08:00:00+00:00",
       "category": "Secteur professionnel",
       "summary": ""
-    },
-    {
-      "title": "Les conseils de 9 apprentis pour trouver son entreprise et réussir son alternance - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHJqeGZpQkFFWXBtVFpVN3lwUDhRV05VS3k3VEFoc2lxQ0V0REo4dER0djc2UXRmcHRjNGhQZ3VIYVEzcFkyOG5SSFh5bGItOGQ1c0haZXFsRnZaU3JNeko5cmhGODhCTG8zUjBHNGtUVVZSQ3g2OW13VXAwOGVOVGVpU1RUbndqaW9vMy1IQlB6cm1mTmRxN2lsU3RydnFBR2RiQmpMWGRYWnV2UzF5aDQ0TlRPRjltNHNlZEtlZWMwaU1FWFVHeWoxRDBqMUE?oc=5",
-      "description": "Les conseils de 9 apprentis pour trouver son entreprise et réussir son alternance Studyrama.com",
-      "source": "Studyrama.com",
-      "published_at": "2025-02-07T08:00:00+00:00",
-      "category": "BTS Comptabilité-Gestion",
-      "summary": "Les informations fournies par le titre et la description sont insuffisantes pour proposer un résumé détaillé adapté au secteur du matériel agricole et de la location. \n\nCependant, cet article de Studyrama rassemble les conseils de neuf apprentis pour aider les étudiants à trouver une entreprise et réussir leur alternance. Pour un étudiant en BTS Comptabilité-Gestion, cette ressource présente un intérêt purement pratique et méthod"
     },
     {
       "title": "Distribution John Deere - le concessionnaire SV-Pro s’installe en Franche-Comté - Réussir",
@@ -515,12 +479,39 @@
       "summary": ""
     },
     {
+      "title": "Déméterre quitte John Deere pour Massey Ferguson et intègre cinq concessionnaires MF historiques - Réussir",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDY4SFZaM3dhSHdYNGxpSGJ4aTVka1dQb0N3cjZDdGtvME5sbTA5SmRnRDR3NmFkV3Q2S250MHozdVRVVHhpNnB6QjExTmhkbWtNSUVQQWhTUGk1bTFBU1pUb0ZuVmRUUnlUWVhHN1ZhNHBtdUVPSTM1Nm1sei1JWWcwUWZpTFlXaE1ISVY3VXZuakx6c2U5OFdDdUNsM3UzRkZzYTUweGpyclpDOVRrcWdMUkpqMHc?oc=5",
+      "description": "Déméterre quitte John Deere pour Massey Ferguson et intègre cinq concessionnaires MF historiques Réussir",
+      "source": "Réussir",
+      "published_at": "2025-01-10T08:00:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
       "title": "Quelle est la puissance moyenne des tracteurs immatriculés en 2024 dans chaque département français ? - reussir.fr",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTW5VS0t3dVRidEN6cUJrWGo0cEh5WFE5bl9wRnVXUkJEV05GcHRSTndpMkJZZHJPWjdmSzYyWkNlaWpWa1c3V1ZTckRZem9yM0JlU0FGbl9oS0VlemJYUDZzT292SkxHY084bnpWMHQxa0d1bjVjWm5ia1VuUThmUTJrQkt2dFpMMWF1UjNkbU9HZGxRNW9Gcm1NOHp0OG12NzBHeEFrUFF6UWxMRVBUdlhOYXptNkNwdnY3RnIydw?oc=5",
       "description": "Quelle est la puissance moyenne des tracteurs immatriculés en 2024 dans chaque département français ? reussir.fr",
       "source": "reussir.fr",
       "published_at": "2025-01-09T08:00:00+00:00",
       "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
+      "title": "Rentabilité des capteurs de rendement sur moissonneuse-batteuse - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNLMjJfMnVKNF9oMWNfS3NWRjdpUllZdHpvZmhvNjh6aE9hRG1pSk1KZ1ZHMVJPdjc4eTh4NG5sakU4MU5KTUZ4dVlWdHlILTkzTzNVTjFiRHA1SkFHQTI5WVVsMHI3Zmljcnc2VEloVWtvMFVhTF9wRTYzTEs3VzhxNk1TTnI2dnozWmFLcEQ1d3l0MUpyUmNiZ2pHemRZeWRyNHZUSnlFU2Y2TGNaR2xBUHhZTTJC0gG-AUFVX3lxTFBmT0JkdmhTSFFSanlRUE9mMk01d2g0b2xyNmcxUjNHZXJ6dFZtUVhyaXduZnJJSktFeEhWYjQwR2ViT1pWSGlVTEdab3MxOFlvVXNZVTdwMW1zYzJhSUpCYmFVbTR0Z2JsbnJVYXJodExDbEdHOHZIMkpUZmtXM3BPMEEzVllLcEtPWWtwOFFWcllYSnNFaE8xNTFvcTdnNUpRSEplbXZ0SmpZektNTVhXVTZUZXZtV0dZaFBpdXc?oc=5",
+      "description": "Rentabilité des capteurs de rendement sur moissonneuse-batteuse Terre-net",
+      "source": "Terre-net",
+      "published_at": "2024-12-18T08:00:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
+      "title": "Franchisé en base, micro-entrepreneur ou auto-entrepreneur, suis-je concerné par la réforme de la facturation électronique - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlZMS3dieTZJTGFLZDBZRV95bEU3U2JWTlpJdnM3SHM0eGdkTlluTWJGS3FjWm9nVEhURTcyM0dPOFE0OEZQR0tqSHRYcWVlNU90S2YzNXZ6NGs2cm4wX3hUUWVVLVZJLUVqQkd4aFNFZFExRENFdmZtMk9XSS1OVDZCdXMzNDhRVDNxYlJsMlJCYy1BX2xOV3Y5WFRRZ2MwMjlxRHg5QWtIeTd6LWNINGJ0YkVSVnc5ZDhmam5qMTh6czA?oc=5",
+      "description": "Franchisé en base, micro-entrepreneur ou auto-entrepreneur, suis-je concerné par la réforme de la facturation électronique impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2024-11-15T08:00:00+00:00",
+      "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
@@ -569,9 +560,9 @@
       "summary": ""
     },
     {
-      "title": "BOI-TVA-SECT-30-20 - TVA - Régimes sectoriels - Régime de l’or industriel - impots.gouv.fr",
+      "title": "BOFiP BOI-TVA-SECT-30-20 - 24/07/2024 - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1RhR3hCbW1ZOUpUejVrZHJ2UkFMLTJMQnV6b3U1bXBJNUJ5aHJpSmtVSWdlUDJ4NmJfOEY2RTMtSTBrcm9xdXNxMG5fZlMxX240emxkQXlwTWhZZk04RWtBdE9fd3FwalNab20wN3ZsYWk5c0R0aE43Wm9pRjhVcmI1Wmg2dVNjNXVITTV3cENxZ3hU?oc=5",
-      "description": "BOI-TVA-SECT-30-20 - TVA - Régimes sectoriels - Régime de l’or industriel impots.gouv.fr",
+      "description": "BOFiP BOI-TVA-SECT-30-20 - 24/07/2024 impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2024-07-24T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -587,11 +578,11 @@
       "summary": ""
     },
     {
-      "title": "BTS : réussir l’oral de rattrapage de Culture générale et expression - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlNFNzAwdTRuSnJQMWl1Y0JGUTJYZFVrMzlnX1dEeUR0eFIydDZxQUdkZGpLS0E4MVpsaUU1M3R4ZHZLTmEtV3pxeDFiNkFKMHEyazB4SHF4T056U1FubHdadVNhSEYxdGgxTlNyd1hpakloUU01WmRyVGMwM29KQXdGOVAtUlIycVltamhvSllZbkhnMjhsWVRaakF1bFd3S2lKNF92Q1hnNXd6Tk93OXhhUmxEdw?oc=5",
-      "description": "BTS : réussir l’oral de rattrapage de Culture générale et expression Studyrama.com",
+      "title": "Les sujets et corrigés de l'épreuve de spécialité LLCER Anglais du Bac général 2024 sont disponibles ! - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWlBUS1RHa0pOaUFILVVUNXlQVTZobVZOakNZOVVKM3oyNUoyVkVmRm9obzBNemVTejVLTDg2MWI4VDdqX1BhdkViY0VSd25xMXoxYkZxYjFLMnFGMlUyRFdjbC0xX2hCZHEyczZBcWpJdFJsamlJM1E0X083RW9ERnhFWWRneGx4WEdFOUhBc01pNk9Kd0RTdm1oTUVVMDlQMGVXQzFzdWNKaktDb2wzQ2R3MXFVRTYzT1prRXBDX2hlZmxadTcyeHhzUjR2SWNGZG5oNmQ4dkw2bmI5eEUyQXRGWTh4SG1ibmhXT2xMbWZfeWpLZzkwdkVCSV8xQQ?oc=5",
+      "description": "Les sujets et corrigés de l'épreuve de spécialité LLCER Anglais du Bac général 2024 sont disponibles ! Studyrama.com",
       "source": "Studyrama.com",
-      "published_at": "2024-07-01T07:00:00+00:00",
+      "published_at": "2024-06-20T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
@@ -614,20 +605,20 @@
       "summary": ""
     },
     {
-      "title": "Mon département | Agriculture Massif central | PAMAC | 426 - reussir.fr",
-      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPVDZxRGdJUF9MdTR0UW1zdGZTMnJKWGxDeTRJRHBBcllkRTJEUVNWTEVwbVB2bTU0eTlTTXhNUFVQeXhIV3hBQVhVd3hhWHpXMmI1RjdwRU80OFNrQXN5OUVRdUVfQmpONFozVmhnTnl1NjRWZjJ6b01OTS1BU3UxZElMTlhpSHMwTWx2UUxvMmRPdDFucDVtWlZoUF9YaG5mVF9FWEdzSjNqdE5OM2lleTNkQm1GZ19HdmVXc3k5SkJROEh4X19YdGQ0aUJEbXVSbFFDRjc4bjZNNnRqaGNvX2stR1Y5SThEYVhDLWFiV005ODJTX3ppUmszdnhxaUo0NUJHVEMtT3BUQ0V5QUhESWZwbnFCT0ZaVExycjh4eEVXdWlBMEpVVjhfV3d1UFhPSjJkZk44R090d0Y3UXR2Z1RxUEJFQTRPYkczZF92RmxFNDhTYmVUczJYaFNwTDdPMDZTaHBBWTAwdlltUzZ2aXFQeEs1MklVN21kVXRqMFRFdGs2YU1wVk9lMGszX0QwMFRZRGNGYmNTNkRTU01zeUdocEZxdw?oc=5",
-      "description": "Mon département | Agriculture Massif central | PAMAC | 426 reussir.fr",
-      "source": "reussir.fr",
-      "published_at": "2024-02-26T04:10:21+00:00",
-      "category": "Secteur professionnel",
-      "summary": ""
-    },
-    {
       "title": "Emploi/alternance : 8 conseils pour augmenter la visibilité de votre profil LinkedIn - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVlieVFRNXZkdmxac2x2bVVnYVF6dUpDZ1pDNUlxeXVoNlVXU0VBV0ZhLUFEQmpfV0hkVG9sb05uVVk4SFZYSEdhcC0tcHlPS1h6YXlTYXFvVVpEQmtxcnF4RV9VYzR4aXpxTUNsalFESVpvYlFaejBpdGdoOVhEU1JpUXUtbnV4VGZjXw?oc=5",
       "description": "Emploi/alternance : 8 conseils pour augmenter la visibilité de votre profil LinkedIn Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2024-02-23T08:00:00+00:00",
+      "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
+      "title": "Test : êtes-vous fait pour le métier de fleuriste ? - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZklLZTRVNVYtNC1fb05jSkE0d1NXM1RLMjI1QkpsenFRMkRNRENxWEVoamkzcV9kOWlOaGtuejQwb0RBTS0xLWxOeXNZeUlmaFRRb1BUdExuSkxidXJoZGRoSC1rUmJBSUtkVFYwVnhlVzBSR0VZTmIyMWdiSFYyOVNtenRReVlNclVJSnQ0bjRrSHF6REctaw?oc=5",
+      "description": "Test : êtes-vous fait pour le métier de fleuriste ? Studyrama.com",
+      "source": "Studyrama.com",
+      "published_at": "2024-02-09T08:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
@@ -638,6 +629,15 @@
       "source": "Studyrama.com",
       "published_at": "2024-01-18T08:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
+      "title": "Délibérations sur les taxes de séjour - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UcVlEaFRuN1VjN2hkR0FRODRCcnIybzNlMnVRdGY5ekU4ZkhXSUhPblpkUWpKWUJsRVZWbUViQ0kzTk9JZkk3MnlsMDkwQQ?oc=5",
+      "description": "Délibérations sur les taxes de séjour impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2024-01-12T10:45:40+00:00",
+      "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
@@ -659,10 +659,10 @@
       "summary": ""
     },
     {
-      "title": "Produire des agneaux toute l’année en agriculture biologique - Réussir",
+      "title": "Produire des agneaux toute l’année en agriculture biologique - reussir.fr",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSC1EUkstdGt3YWt6OVk5VGFnR0ZnNDczSTU4RmRpNG1hcWphQk9aUHBZeVFoWVBOUDFFd2JHUzgtV0stYU1oay1rTzZMeVZtclJpOW15U21UNXJVdUpRLXNCVXRyTzVLZDlOenM3bkFLb0x4YWticmlsdW84ZkZKcnBjLTNLckNZNEJDbHZ4U092VWJJSXc?oc=5",
-      "description": "Produire des agneaux toute l’année en agriculture biologique Réussir",
-      "source": "Réussir",
+      "description": "Produire des agneaux toute l’année en agriculture biologique reussir.fr",
+      "source": "reussir.fr",
       "published_at": "2023-10-12T07:00:00+00:00",
       "category": "Secteur professionnel",
       "summary": ""
@@ -686,9 +686,9 @@
       "summary": ""
     },
     {
-      "title": "Mastère Audit, Contrôle et Comptabilité% - ENGDE - Studyrama.com",
+      "title": "Mastère Audit, Contrôle et Comptabilité - ENGDE - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRmQxajZxR3Q0VDZrNTVhaWNMWWpJd1ktM2ZmZTBfc0RxVGViZWg5Zjh5WUlaMW5IajJDU0tDN24yU1l3bTRvUFBxWXJ4VHVKa1VMSGktcldWNDBZOVJLNWgzUFNFN1ZaeF9LSFhkVzBZNUxIMC1TSVVzc1lValVzV0duQ2haUmE0YXJpQi10Z1pZdHpaM2N1Tmd5MmRTNVJZckViMGtzQzRjZmFjcHpaZ0FSMTJlbGU1am1TVnJtSmE4N0lwUDhJQTBrTjNxYXRHaTgxaG9ZaFNSX0VTalI5YjdXM2toME43cVE1b0RVc0RHTFVqY3A3d0pKUk45MVhDZE5KdUxR?oc=5",
-      "description": "Mastère Audit, Contrôle et Comptabilité% - ENGDE Studyrama.com",
+      "description": "Mastère Audit, Contrôle et Comptabilité - ENGDE Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2023-09-01T10:53:04+00:00",
       "category": "BTS Comptabilité-Gestion",
@@ -704,9 +704,9 @@
       "summary": ""
     },
     {
-      "title": "Diplôme d’Expert Comptable (DEC) - Studyrama.com",
+      "title": "Diplôme d’expertise comptable (DEC) - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdk15WERlMkVHT0ozOUNpQUJnaXpWbTdxalZLb1ppckY2N1pVMHNqbHMzdUVFMFNndlloNEJzeWRQZDNuM092aGEtR01JZGdKckxzUFFNX1lCOHpGWUZXYVN0U09lUFF6VGhOTldaM2U0blVhVGNTaUtsdVBTTHVIMjVtQU45UEdjQnlHYnZHd3pRaHd1TDk0QkQtSzdES3c1YUhxdndYdm9EOGlPdktpOUZSTDNwN2l1SDhfNjl1YUJ0azJ6NGRnbDZVZkdPQmNwRnpLQjBzMFBDTVp4bWl2Y1IwbDBwZHg5QmdYZTQ1WUhqNnVHVVk0TklUSQ?oc=5",
-      "description": "Diplôme d’Expert Comptable (DEC) Studyrama.com",
+      "description": "Diplôme d’expertise comptable (DEC) Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2023-08-31T06:42:56+00:00",
       "category": "BTS Comptabilité-Gestion",
@@ -722,12 +722,12 @@
       "summary": ""
     },
     {
-      "title": "Alternance : trouver un contrat en juillet et août, c'est encore possible - Studyrama.com",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNamx1ZWgwVWtVTUNURVJranpVMjZObi1tNXZhaEU5eGY0SmZfTks5SjdfMjFpUzJNM096b3FaRGs1NGw0YmJlZ3phWlVWTzE0TkRpZzVHeXpTbkxIRXpaSVRzdGxQdHdxYjNIaVdSclp2OUNlQk56U213bUYzdjhCOTNrbVlQN1QwR2hWQUstZlV3dWgwb0JnOUZhQUIyaDI5NHV6RDF1VXFRUVV6a3NCSUhxNHRybXE3NFRPU25xQUpzOWFJNnVxYmxyQnJKc1VCTnVOM3RTUERwR2xsVE1pc3lQN2xJQXFrRlpGOHlnMmVJeDlEM0N3?oc=5",
-      "description": "Alternance : trouver un contrat en juillet et août, c'est encore possible Studyrama.com",
-      "source": "Studyrama.com",
-      "published_at": "2023-07-12T07:00:00+00:00",
-      "category": "BTS Comptabilité-Gestion",
+      "title": "L'essai des tracteurs Massey Ferguson MF 6S 180 et MF 7S 180 en vidéo - reussir.fr",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFpZY1Vtb1VJcmhUQVJueU42VEVMRTdEMlJKVlY3cUZLM1lzVjFNbERqVnFISTdyV3owQ3hBT0NMNzVkMER0VUF6SUd2YVMxRVd4NlhWemdCM0dMRGh6eUZnelByOE5Ud3hLVTdEV1phU1Jtc1hsVVBRd3gzb2F6QXdhSUg2T3dETmQ3RFQ5Y29CTS1GeW9wUjJJbGhHRDJiQ3NYT2ZXOHpUdw?oc=5",
+      "description": "L'essai des tracteurs Massey Ferguson MF 6S 180 et MF 7S 180 en vidéo reussir.fr",
+      "source": "reussir.fr",
+      "published_at": "2023-05-16T07:00:00+00:00",
+      "category": "Secteur professionnel",
       "summary": ""
     },
     {
@@ -749,12 +749,30 @@
       "summary": ""
     },
     {
+      "title": "Le paiement en ligne de la CFE et/ou IFER et des taxes foncières - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGl6eXJzRkhreFMtNUxaVTNVNmFqbjdhbHI1RW90ak1fUjhpY3BrZGJWR1dWSnBxWmt6eENXS3YzNjJvSVd0QmNOeGg1eTRrSzR3VzN5ZXB2bnlFMXBGM3BIYVNSMkZSRGVMTzhaeVdZY0VraldGeC1zZ1d2cDdVd05aaC1IQm43SFBCUGg5Y2VOOTIzZ25V?oc=5",
+      "description": "Le paiement en ligne de la CFE et/ou IFER et des taxes foncières impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2023-04-13T07:00:00+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
       "title": "Alternance et impôts 2026 : seuil, obligations, dates… ce qu’il faut savoir - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHFGWUpXanlYd29mVlhJdkNlMjNHb000UUl6NUhReFY1M1pEcy16UFppSmVsSEphVVIxMkxDN3N5M193X3BZMFVqVkZPM3hLTzdCR19hUmNIOGxZa1VRQVJqOWZMb1QyREJYMmdQd1FpV0pFWEJ3VDVvbHlQMW50ZzlFZjEydjI0enN5SHdzRHF6aDRKYjNzTGY4WDBEY1AzWVNia1lOTjVHeDBCaGxmR0xDeHlOVW1ONXhPeTlFZEdtVzAzdmVUamJlZ3RhcDI4M2lnNkRUaEg5MFRFRmtLelc3TWxzamMxWEZTcA?oc=5",
       "description": "Alternance et impôts 2026 : seuil, obligations, dates… ce qu’il faut savoir Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2023-04-13T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
+      "title": "Une IGP Agneau des Pyrénées est lancée - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXduT2hqZVRnX3hRYkktMjFIOEFSUk5YR2N1cHI4NDV3dnFsQnJuWjF5SU44YjFTR05RTGJmUlMzM0JpMzdnS0JKV21YRFRGTmxEdkt0R3hLZkRjQWFNdDZ3T0VTU0VZTHNLLWFkblk5UjNZS0ttRTc0MUlpRzVDME80WFlhd3NlSkk1YS04V3BWTTBBWjRtSUp4cElJbXN5ZEV6LVZyRTBUcVlD0gGyAUFVX3lxTE5XUkdVV3p1RFpVemhGaF9CTE1ERktCekFwSmJsU2w4ZE8tWXcwOVgzUzQ0QkUwZmZlbVEwcjFBMVhaMmgwOUdOYzFYUVVXeVN3YzI4XzBFRjJqeFdnRl9fa2xJRmFwMG1SMmxVUWtmWGNDUGRWbElwS3kwZG04OUtFUlE1NF94eUsyc2NTc0VLdW1KVERiM2VUTFpZRURQY0VnLXgtRmxIaGlIZTVrbDdQQVE?oc=5",
+      "description": "Une IGP Agneau des Pyrénées est lancée La France Agricole",
+      "source": "La France Agricole",
+      "published_at": "2023-03-03T08:00:00+00:00",
+      "category": "Secteur professionnel",
       "summary": ""
     },
     {
@@ -767,9 +785,18 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-SECT-50-30 - 21/12/2022 - impots.gouv.fr",
+      "title": "Le Sival dévoile ses innovations high-tech (diaporama) - La France Agricole",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUxhQ0JZaEpCSHloUW9GVS1HN1hkS0hhcGk5NThsWTIxMUM3YklLR3NqRTBqbUozMGZDRUtIRGp1UzhkbFdsUHNXQXMzQmVTM1RUb2NtZHdieDItb0dWMEhpcjRFV2pOY2JDYTBFZlFZdFlYS0J1NFVRX3MzbFBLZGlvTHZKa0lOcFRPcjh2NEV3ZnQzMGo3cnhBVVlHM3dJdmVRbEJYRkrSAa4BQVVfeXFMTktNLTRkaUpBc3lDWmRqVkFMcjJ5emRiX19CbllZVTZ3OFdXV09FclRRX0pLSGFDMEE4NW01WWhzbEYtdVdLekxDZkxyZFB1SWZscUNyNWJHeFlndkxNeW5FQU1VYkY5N1FETHZqeW5hQWVtVDlhRHA1RVYyS25ydjJWZ1NfbzF4TWxkZHBYNWtyY1VDRy1OeWxOQVVhSTY0Q2g1R0VlUEd5eFNfQjBB?oc=5",
+      "description": "Le Sival dévoile ses innovations high-tech (diaporama) La France Agricole",
+      "source": "La France Agricole",
+      "published_at": "2023-01-18T08:00:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
+      "title": "BOI-TVA-SECT-50-30 - TVA - Régimes sectoriels - Opérations bancaires et financières - Liquidation de la TVA - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcEdaYzhiZ04ySlNGUG96dWJQczNkOXVJakZqSVN0RHNkaUNPUTdCZmx5V1hLNkJicHFqWHJOT0NkeDF5MXFBS0VOWDR4NUJ2a1lZd0QwNThteEdHaDdvTHR3SDAtVlZ1ZW85WlppVmNwV0k4cU00TFpQeTdqejVwVFdDRktUeW5WZUNZWWtnMzNhWFNZ?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-50-30 - 21/12/2022 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-50-30 - TVA - Régimes sectoriels - Opérations bancaires et financières - Liquidation de la TVA impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2022-12-21T08:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -800,15 +827,6 @@
       "source": "impots.gouv.fr",
       "published_at": "2022-06-22T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "Comment rédiger un rapport de stage en BTS CG ? - Compta Online",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XOVk2ZXZReHJYdGRFNTZINmVMWVBObWhVX25NcjhIRHJocmx4ZUZSWVNOaGRVVldwaHJXaTRELXZMeU1GZ19MeGdqeUFYb3AtNDY4UUtUQi1kX002OFVvakptOWtWWkphU2twMmJPV080SEM1NWdXMg?oc=5",
-      "description": "Comment rédiger un rapport de stage en BTS CG ? Compta Online",
-      "source": "Compta Online",
-      "published_at": "2022-06-03T07:00:00+00:00",
-      "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
     {
@@ -848,6 +866,24 @@
       "summary": ""
     },
     {
+      "title": "Formulaire n°3233-SD - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTFWVlNUdUFEN1E2ZUZTYzBWUDNoM1dzNC16WmdYd0xVVkU2cEo4UTJoNWFoTHRIMHhXNWlrbkJlWXk0Z0FISFdSZjliaGRDV1BGLVdSekJnQnI4V1RQYTljdnYxZVJ3bUJIclpRdTVNbmFLNmhyQWRWY0stT2NWMnZUdWprejVpZEM4ckd6ejBUUlBUN1cyRk9Ebmk4VGpxaWxOQllVQnI5TExxNnZZNHNNSEJCQQ?oc=5",
+      "description": "Formulaire n°3233-SD impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2022-02-09T21:29:52+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
+      "title": "Formulaire n°3666-SD - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYUlBSUxob3dyWjhBNUdiN1dzZkxUSDBneTUtenY2NWlXVzc3V1VUUmUtaGxCMUt1eVVXWmgxNUVOa2FyUDBkWUFoQlo3bWVBRXR5QlZ1elR6Ykp6TWRpQTBhR19YZEN3VzZYdUxWSXI4dXp1eEtQSDZoQWluOUMxdXVwMUtuQQ?oc=5",
+      "description": "Formulaire n°3666-SD impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2022-02-09T19:32:53+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
       "title": "Le montant de mon impôt ou taxe est supérieur à 300 €, comment dois-je payer ? - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZYVGZHNFpocVdEUXl6NHZnNTdmSkZiSXhqcGllTnFpUjlma1N5Y2EwNk5DS2lIYjh5R3QxYmtLaHdSM3ZNdUdyNXlUX0ZldnplZkpYUHgxMGpPNExBc0d1bEl2dDZVdWlQcURQM09wMVRxeWFmN3VrMnU0TVZGalRaUzNQMXBmTUJiZ2k2bnl1TE5rbkluYXdacnFqbHk1dGxoV0pGcnM0V2ctQ0w5OQ?oc=5",
       "description": "Le montant de mon impôt ou taxe est supérieur à 300 €, comment dois-je payer ? impots.gouv.fr",
@@ -866,20 +902,20 @@
       "summary": ""
     },
     {
+      "title": "En tant que micro-entrepreneur, puis-je être redevable de la TVA ? - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjFJYm0xWlVNNGY3TTU5RGV1eThkQjBNSUF6NktPcmtaN1dXZ2YtVzA1QWh4WG5ENTlzZEZjRlE1T1NSa1h4MW5YOU1EdUVVQ2hJWWZ0WjZFWms0ams0NEEwbmlUYlIwSHF5WjNMTjJNZ1EyWlM2Y3kxNVkzRGcyTzNsTWhqdEFvLXZIMGwxSF9MWXNNeVFaV0JvVjBYVzFzRlRfdENMeFVDbC15RUFaMG9HVzg?oc=5",
+      "description": "En tant que micro-entrepreneur, puis-je être redevable de la TVA ? impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2022-02-09T11:38:54+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
       "title": "Fiches focus sur les téléprocédures des professionnels - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CM1lfSnctLUxGRTlybjh1VkgtRlQ2OHBaekJtS1F2Uy1NblA5Wno5N0ZpTGFQT1NraW5lY3ZJeWFKc2hoY2NyREl1OUFEb3oxbE1GN21HZWhneDgzZ0hVYllyWUQtYlN6X1p3bzVrQQ?oc=5",
       "description": "Fiches focus sur les téléprocédures des professionnels impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2022-02-09T10:19:49+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "Formulaire n°2705-SD - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vc3Q5NmN1dG9UckpBaGRCSmlsekhwTW1iUm9GY3JVMENwc2lUaG54TmJXdDJFQzZ2eXRvcmdSdDJvWjBJTldGc2lmanlHSUp0cVF4eUdnbHFpYnJEMW1mQ2J4cUMydmlSU0N5SE1xTkhObVVWY2RITEtNYw?oc=5",
-      "description": "Formulaire n°2705-SD impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2022-02-09T09:23:59+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
@@ -898,6 +934,15 @@
       "description": "J'ai besoin d'un bordereau de situation fiscale. Comment l'obtenir ? impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2022-02-09T08:18:00+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
+      "title": "Formulaire n°2735 - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOE9XME9ZaGJzZWt0UXM0blYtUlhSY1JISzFXU3FKUXRWQVVQTnBJNHpBRXUtYXVkLUZmenhieXppalA5dl9ZWTJoZjhnWVcwNmYwV0RfUWRnaFNCR19BZTZKNk1CaWFGWXNRNU5CRUliYURIczZFMU9vTXVISGNjSzdfRDdya09aX2dRSF8yV0c1anZxT3c?oc=5",
+      "description": "Formulaire n°2735 impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2022-02-09T08:10:49+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
@@ -965,6 +1010,24 @@
       "summary": ""
     },
     {
+      "title": "Le tracteur autonome NeXaT obtient une médaille d'or - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWlocTh3N1BIQXdvOHNpalhoVkphQmpHNXBkbUszRl9OQ3JUbGZlVVVQVTJpN0RERms4UmNVVzhxZFp3SHFsdVFxclAtcU5UMWRoMWpLZGRsbGxvYWNlakJTd0RpRmhSYTV1d29PaGpZbHVaTnc4MDc3cWJUYXJMWGRELTZTZ2xMTlVWR1R4WGhJZEVnZE54cnQ5TXBCSV9ySUtQTVZDX3piRFdKQnVydlE3TFEtYnBVVDFGcjAyZzN3TkxrVDJRbHh6dGx1TGpqNC1QUnJMMWYwQdIB3wFBVV95cUxQZE1yM0J4dG9Sb1ZQRlF0eFM3R1VpVDRNRUs5ZjRsNFFJaHhlTFJWWm1pNk41QVlfR2xyWjAyRDZLbDAweE1uUFpvSW1SNTFhU1RLS0NfUE9UQjhieUZiZ090QjFjemMyRGJKVlFyLW1ubDZuNzZZOXFUaU1aYVFub2VxTVQ4a3F2UnBxUlB5TTM2SzhzbklfaXFWWXFwOEs5Zzc2cmxISy10bHdQYW1wcy05RVpNSjg2ekkxME1MYlpSUC1lSUlsMkdpT0ZqVTFzdlA0UHVDdlV3U1E3RkFF?oc=5",
+      "description": "Le tracteur autonome NeXaT obtient une médaille d'or Terre-net",
+      "source": "Terre-net",
+      "published_at": "2021-12-20T08:00:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
+      "title": "Consulter les résultats du DSCG 2026 - Compta Online",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObno5OVpPNkNqQ2V5VXJBUW5aNW92MTRJZVcyOHFYZTh2dTg1UjRSUGloZW5fV3J0bUlNam95MUM5R0VVRWExbVQzczM3SnAyZHpRRUxxdzg2eDVDaVp3c0VnUUtDYXFNU2cyeHQ2VUN4QTJyUWIxbGVLQjRwS2pJaTBB?oc=5",
+      "description": "Consulter les résultats du DSCG 2026 Compta Online",
+      "source": "Compta Online",
+      "published_at": "2021-10-26T07:00:00+00:00",
+      "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
       "title": "How can I challenge my notice for residence tax and/or the public broadcast licence fee or property tax? - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERacDFISUZjWWlNWjZhYlhsSTBBMHZUc09OcS1YUHE4Mi1FREhGc3ZSdlFmeWFIc0dFUWdUUHhMVXBXWUNvN3ZOdmJkRjBfRmVxZTVzLVp5UDRrOWE3cnY2NzFCc1RROEEwOG0xcGxuYWIyQ3h4Wi1seHExME9VNDQwLXY4NjFQTTNtUElMSlMzNTJlSVVkWU5oYnNzZWFVSHVHZkstLVdWRzY1NVRueUpNYkQzcDBjOHlV?oc=5",
       "description": "How can I challenge my notice for residence tax and/or the public broadcast licence fee or property tax? impots.gouv.fr",
@@ -974,12 +1037,21 @@
       "summary": ""
     },
     {
-      "title": "Payment extensions - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wNDE1c004aHFVOUM3Q2pMRG52RWJaTHJCZ1FZZzNRMW94NFVlbVFOdG9oUXdyclB6cEVJV1lVUTlOaUwwRkV0bXo4RXp4NV8tYTFncms5YjZqZEJzR1gxbzk4Q3REREgyYjJ4UGNJRjRScnh1WlB1dWJmUQ?oc=5",
-      "description": "Payment extensions impots.gouv.fr",
+      "title": "Spécifications externes et normes AFNOR applicables pour la facturation électronique - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sdHJiNnI0X1QzeW13U2FLRW9GVnQ1MnRPSlhkTS1DRVlJaFhJQkN0VGVVNjhnTXFWbXViempwbXVGb2NBcGJGV3ZKOS1rWVJYXzN5VkdBWnlOSnZ3RGhJelg0dms?oc=5",
+      "description": "Spécifications externes et normes AFNOR applicables pour la facturation électronique impots.gouv.fr",
       "source": "impots.gouv.fr",
-      "published_at": "2021-10-05T07:00:00+00:00",
+      "published_at": "2021-09-30T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
+      "title": "Sujets et Corrigé d’Anglais - BTS Professions Immobilières - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdWRMbU9rWjcxR3BGaUhydzlRTDEtdkpCdkVRazB1WWxtdDhYTlVtRnF3S084cHVCQmNWVVlLRUNVVk8xUmlOZVpUU1RicUlLbmh2OHR6RlkyOElraFN2dmdVRDRJd3JsZjNCZnpJSmxOWEhaR2NkLU5semQxeVBFWHM2YTMwdG52VUNSdGxPc0dNdDc0Nmt4cGJNanl1VVRRakpaUmZ6ZUptS2FqTG16Tm1zcjgwdXM5SWR1N19ucVkybFhKUnBReEJUNVVxV3ozYTAtRzRoYlB0amswSWdhMzRlWFVFWl9ZUVF4UzFPaGl6RndvZmROMW1zazUycng3ckZiaDBPcGVuLW53Zmsw?oc=5",
+      "description": "Sujets et Corrigé d’Anglais - BTS Professions Immobilières Studyrama.com",
+      "source": "Studyrama.com",
+      "published_at": "2021-08-24T07:00:00+00:00",
+      "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
     {
@@ -995,15 +1067,6 @@
       "title": "BOFiP BOI-TVA-SECT-90-20-10 - 13/08/2021 - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjNQbUpLZDNueEdPOS1ONHRWTUxiZE1aME1rNEhlN1VqYTFaV1JyRnJCS1JnMW5VREJ2MXRCYmxKZDhaYzBWR1Z2aHlSSVJtSmctLVU1Vi05UFFkU0VqbTd0VEljT3hpdFBWUW5idkxJSk9KMU1mS1ptc0VUMlM4WUhZam0tNFF4UkdCaDRMN3RTazY0ZEFnaQ?oc=5",
       "description": "BOFiP BOI-TVA-SECT-90-20-10 - 13/08/2021 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2021-08-13T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-LIQ-20-10 - 13/08/2021 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDJYTTlJR3BVNV9VenpjSVpIM2ZKV2JzZE1NaDd1MXB4UlM5cVB5a1lEeER0dEVGY2F1SEx4ZXBweFdKNmUxZDZYajdZaU1nVGotWXY4cEJnZWM4WC1iTnRmd0ZnWEFDcWJJT2g5WVpDMGZGaDBJVmhtbTdFTVktQW10MDQzOXVXRk52dHNsUTZhVDA?oc=5",
-      "description": "BOFiP BOI-TVA-LIQ-20-10 - 13/08/2021 impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2021-08-13T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1082,11 +1145,11 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-DECLA-10-10-20 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmNpWFV6U3B4UFQ5MEJhbEx1cnREZDBWcWZfLXJNLS1GQU5aUE5hLXlKdzZlRDk0UDBLUlpfRC1kMGdPT2luVjVBaWdJLWVDbXJoanNpd1hNaEdSNHRDVXBaY1ZfLU53V0F3b08zb1N2dmFzby1LOVhvcFp5dFZBWEhzdkVrOGlQZ0xXaV9QWU16S0w5cDdaX3NR?oc=5",
-      "description": "BOFiP BOI-TVA-DECLA-10-10-20 - 12/09/2012 impots.gouv.fr",
+      "title": "J’ai reçu mon avis d’impôt et constate une somme à payer. Quand et comment devrais-je la payer - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHhxMER5SU1MWXBpd0Yza3RJWVVzS21idDFLLTh2Ym54bmoyc1FFcG5FcjBtYTE0Ry1BdnJudWZSUEVrTzY5WGNURnA3Q09YQV8ydXgzWlFnem1LakRGWWVaWWNTOVUyVXkxZkRkUHVZWGxvYjI4TEp5U0lBUEdDd0FvY0lCY3pKd2s5dHUxMkZlRVpOZlpRZEk0dnFzcmNtb3daeUxMZFFoekVxTjBXUWpZLWF1TEYtS1ZGZFBGQ1B3RHd1?oc=5",
+      "description": "J’ai reçu mon avis d’impôt et constate une somme à payer. Quand et comment devrais-je la payer impots.gouv.fr",
       "source": "impots.gouv.fr",
-      "published_at": "2020-07-23T09:07:59+00:00",
+      "published_at": "2020-07-21T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
@@ -1097,6 +1160,15 @@
       "source": "impots.gouv.fr",
       "published_at": "2020-05-06T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
+      "title": "Vermande - Un tracteur enjambeur monorang et une nouvelle gamme de laboureurs - www.reussir.fr",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmtaRVlVaWJNX0xadUFDU0EtV0RudEY4VF9JalRUNmdVRXJJcGxQYUdxSkN0czNrdloxbjEyeDczTTZzR1hrUDNRYU1oMjV2RFMyYjA4anBhcjZ4VjhZRWxPZ1FHYUhsd3JZdTE0aFhLY3dMb2RVT2FRV19hQTdsUU9CLUQ2T2ZYYnIzdHl6QUtZa2hTX2F2UnppT25nbXhPZjZIeWJQUnkxeDQ?oc=5",
+      "description": "Vermande - Un tracteur enjambeur monorang et une nouvelle gamme de laboureurs www.reussir.fr",
+      "source": "www.reussir.fr",
+      "published_at": "2020-03-11T07:00:00+00:00",
+      "category": "Secteur professionnel",
       "summary": ""
     },
     {
@@ -1124,15 +1196,6 @@
       "source": "Studyrama.com",
       "published_at": "2019-08-28T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
-      "summary": ""
-    },
-    {
-      "title": "Des solutions pour le vieux matériel - La France Agricole",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY3dnVHJNMG9TeEtUU0plam43MmthOXhLcF9JNzU1NXY0alhtLUN3NmVBc3Z2OFRTOXNsYjJXMlVxS1V2Y3lRRXdqZ1VNSXpiajM1SjRiamI4SURWU3VmVC1Zc0lzbE9Oa1pDbDdxUFZtNVVpZ3hscjJYS0J1ZFQxQk1WTXJDTDloSDRBY1MzaTBJMHFDOGfSAZsBQVVfeXFMUHI1V083SHJKc2VDVDBYV0c1OFJSUmQ3eE9fQ3hKVWkwd29BZVFDSnFBeHgxOWYzZ0R2aWtIRU8yTzcyNW52XzhXTEJTZ19Zb0hlVVVmanRQQlQ5bzZxU1l0NG81a2VNOG04VWlZQTFFX0JGQmFqZ0lUZmdxRFVrdV8wTGtueEhCbHdLdmM5OEt1eXpkbUVXMzJfVkE?oc=5",
-      "description": "Des solutions pour le vieux matériel La France Agricole",
-      "source": "La France Agricole",
-      "published_at": "2019-02-06T08:00:00+00:00",
-      "category": "Secteur professionnel",
       "summary": ""
     },
     {
@@ -1181,10 +1244,10 @@
       "summary": ""
     },
     {
-      "title": "Lindner Un tracteur pensé pour le handicap - www.reussir.fr",
+      "title": "Lindner Un tracteur pensé pour le handicap - reussir.fr",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zdnJXUXlieDBneFRoUFF4cm1tY0cxeFlidmNlbHkyNzNqNTA1aUViYVUtNHVERjBpclJBRzRqeUhYY205WEFCQXh6R3pGMFdjZFNCTVNZSVV4ejdmb3ZNLW9yQ1luSmJUS3hkaldrSjdUaGdY?oc=5",
-      "description": "Lindner Un tracteur pensé pour le handicap www.reussir.fr",
-      "source": "www.reussir.fr",
+      "description": "Lindner Un tracteur pensé pour le handicap reussir.fr",
+      "source": "reussir.fr",
       "published_at": "2018-09-25T07:00:00+00:00",
       "category": "Secteur professionnel",
       "summary": ""
@@ -1258,6 +1321,15 @@
       "description": "Salon Studyrama Etudes Supérieures et Alternance de Dijon - Samedi 16 Janvier 2027 - DIJON Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2018-06-06T14:38:25+00:00",
+      "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
+      "title": "Salon Studyrama Sup’Alternance et Apprentissage de Metz - Samedi 23 Janvier 2027 - METZ - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGRqRVUxbUJnU2o4c1I4eER6Qy1MYUZ0UDhmZ2FNck52WmVaaExQNHE4bDRRQ1dUUUJBTXVhbjJCOUhhSWhYcTV3TkQzc1BUYUZCVGxjZnZWa1c1WkJhQUNqc19sTXp4Zll3QmxDZjhhUlBUeTlKZUE0T0lfTU5jdg?oc=5",
+      "description": "Salon Studyrama Sup’Alternance et Apprentissage de Metz - Samedi 23 Janvier 2027 - METZ Studyrama.com",
+      "source": "Studyrama.com",
+      "published_at": "2018-06-06T14:35:43+00:00",
       "category": "BTS Comptabilité-Gestion",
       "summary": ""
     },
@@ -1397,18 +1469,9 @@
       "summary": ""
     },
     {
-      "title": "How do I get information on the progress of a VAT refund claim? - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEdjbi1lVnZ6dFhyMWJuT2JoSWw3aFNxM1FGZ0szd0dmX2MxVjM2SFFLNlY5T3p5b2tpbzVUTklTUE85MzFuWFR5ejltYlAzWGNURnJJc2I5TDJvdUhNREhZVG1rRjdjcnpNa3FMel9YRjRPeGtpSmRCMGhWWGlqSnUzekExQlR6VU1zT0xhLWdWdmEyZklkaGc2MGs2VnZwZUtGOUtvSllvZTdDRzBiek1MUTJMUQ?oc=5",
-      "description": "How do I get information on the progress of a VAT refund claim? impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2016-12-28T08:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-SECT-50-40 - 07/12/2016 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-50-40 - TVA - Régimes sectoriels - Opérations bancaires et financières - Déductions - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNallKWHRjR09vX0RBeXp2d0plNTQ1UUhwbVBEZGFkLURNbGRHUk9YSDgxcWswY2hta2lJSzNsQW8taE5Wb2ZXXzA5Zmt0WlZYTm9hbEZDX3lhUEVKb2dxM19kU1d4OV9NY00za3o3bnlJckEtd0lmRVY4dExpOXowdnpjTzlKRGZUUlViX0xDM2pCejlG?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-50-40 - 07/12/2016 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-50-40 - TVA - Régimes sectoriels - Opérations bancaires et financières - Déductions impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2016-12-07T08:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1447,15 +1510,6 @@
       "description": "Je fais une donation ou je reçois un don impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2016-03-30T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "Je veux corriger la déclaration que j'ai déjà déposée. Comment procéder ? - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmpOTmNmaHNRaUIweW90Zm1ZRTNnSVdsSkJVd3VRcWVKaTg1QjYyQTdaSm44MkVQTWtYVDlrV2lwamgwb0h0RTdDLVM0R1JkVGR0TGNuV3ZUZGQ2RjNQdnNPdXVTNExvR1hIRzh2NkdVZ1VLeGM2ZEFzNlA0U0xRdmFCVVJWbjFxZzBhbDdWMUtFOTgxLWMyVDZIdHdaMzhNYnZBUi13RkpSMU15T2lvTEtFYkhWekRSR0E?oc=5",
-      "description": "Je veux corriger la déclaration que j'ai déjà déposée. Comment procéder ? impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2016-03-22T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
@@ -1514,9 +1568,9 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-SECT-20-50 - 29/04/2014 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-20-50 - TVA - Régimes sectoriels - Cinéma - Exploitants de salles - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkRjRmhvSmRVU3pEVVdRNEIyZmFYMDZQb1o4R2t6VFVOLWVlOGxCc3NBWnU3ck9IMGZOSkg1bFhUWVVWTmM4bnNhQVE5TVprYXE0d1RiRzk0bkNMd1N2UGFyV1hnZkx0WFFCcFhxMFdzTnFNTk56S0psTVlOYTV2Q08tZmVOSVdYcy16THRQM2V2UHBI?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-20-50 - 29/04/2014 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-20-50 - TVA - Régimes sectoriels - Cinéma - Exploitants de salles impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2014-04-29T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1595,6 +1649,15 @@
       "summary": ""
     },
     {
+      "title": "Joaillerie de luxe : des métiers en or ! - Studyrama.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUNId1pETGtvRmlSMThQQVBoQ1hITzVXN3hNWVdSd2Fpd1o4RnhFa0M3bzNuUHRhOUlqOGRrcERYV1h2NXk2NGtzSnY4NFh4bWdoSldiYnlSUmhkOFU4cGhCd3c2M2EyNUNPYkVRcDJGa09FYWo4NjgtNWhKaTJPQW02TURhamNydW9waVZ6NHo5a1pfLXBERkh3ZzE?oc=5",
+      "description": "Joaillerie de luxe : des métiers en or ! Studyrama.com",
+      "source": "Studyrama.com",
+      "published_at": "2013-02-07T08:00:00+00:00",
+      "category": "BTS Comptabilité-Gestion",
+      "summary": ""
+    },
+    {
       "title": "BOFiP BOI-TVA-SECT-80-60-10-40 - 28/01/2013 - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVGZFbzN0bXFsZ0JKMUlKV2VfOGNSTHlHaUlFVlhrb0RlNGdRUFV4ZUdiZzdpaTRXOFpKVzVkQWQzNFp3c0Y1Q1p2RGxEdFJQUmdrMlZNM2c2cEQtSkJPOWw0bThQOWJlX2ZCMVN5ZkdIc0FZWkh3Ri1qQ0QxRUhoWXJmR2lNc3ZGSVUwMXRWV0tGcG9CUlpDSnVrRQ?oc=5",
       "description": "BOFiP BOI-TVA-SECT-80-60-10-40 - 28/01/2013 impots.gouv.fr",
@@ -1622,18 +1685,18 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-SECT-30 - 12/09/2012 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-30 - TVA - Régimes sectoriels - Régime de l'or - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkt1S2laZngxQm9pdDRqcWhQZ2dZaWFxUjhlb1F1WmJCRVNpTWN3Ny1wdFExMjFoNktwLWc1ZWxZbzdlTUx5RmM1Qzc0U3kxaHZxRzJfMXRRVHdUb1VKX25sUnI3QU1OWEd5Qk9DWHhMakQtX01mVi15dk5idktsSm1sZVMzbTJOcTVYdG05SG0?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-30 - 12/09/2012 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-30 - TVA - Régimes sectoriels - Régime de l'or impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-CHAMP-30-30-10-30 - 12/09/2012 - impots.gouv.fr",
+      "title": "TVA - Champ d'application et territorialité - Exonérations - Livraisons d'or aux instituts d'émission - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzhLYTRUZ1VtWWVkRVNYZUtqZkJfZEtaTkNKalFod2dzcjBPR0xYNUVJanVVTUVvMVFEVFpjUzVCeTF1d3VzOU55N2Fad3FMUVB6Nm9hM1BCYk9sdUZsbEhIQ1lQVlk0UDI5Y053NGFlc2cydDlLQ0tOVTgzSDY1WDRGSDFYd0hqbkZ5MmdqVUNBSnVseDZSc2J0MFpxdw?oc=5",
-      "description": "BOFiP BOI-TVA-CHAMP-30-30-10-30 - 12/09/2012 impots.gouv.fr",
+      "description": "TVA - Champ d'application et territorialité - Exonérations - Livraisons d'or aux instituts d'émission impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1667,6 +1730,24 @@
       "summary": ""
     },
     {
+      "title": "BOFiP BOI-TVA-SECT - 12/09/2012 - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeWVPZEVVOGlzVlVGR1l0RG82ZGVTR0tueTRJSlFoX3hhV0Z6QzVYX3ZJSHJhdnYxczNmaklLSlU4Y3YtOTFWMFNicWluWDB2UmRsS0VPU1I3SHZBeV9yZVFRcDdHeXJHX2ZYZGw3WFhLVkxtaVRseVlQVlppWDI5NnBJTlpkOV9qMmFrMQ?oc=5",
+      "description": "BOFiP BOI-TVA-SECT - 12/09/2012 impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2012-09-12T07:00:00+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
+      "title": "BOI-TVA-SECT-50-40 - TVA – Régimes sectoriels - Opérations bancaires et financières - Déductions - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXpjbXQtQU41TTU4VVBRcEFzY2dDcC1lUEtWdXJHUXFnbVNmSGYzSVhMYWF2VUhlUzRnX25qdFJwc3Etd0lvSndVdGtnczdlMDJnQXU1TDRRNlQzbWVwdDlSWW1ucmJUaDgtWnptTGdrdGZBSTZ0a2FvVmdMWE1HcmoydWl5MVR0SjRzU29HbGd3Nmkw?oc=5",
+      "description": "BOI-TVA-SECT-50-40 - TVA – Régimes sectoriels - Opérations bancaires et financières - Déductions impots.gouv.fr",
+      "source": "impots.gouv.fr",
+      "published_at": "2012-09-12T07:00:00+00:00",
+      "category": "Comptabilité & fiscalité",
+      "summary": ""
+    },
+    {
       "title": "BOFiP BOI-TVA-SECT-80-30-30 - 12/09/2012 - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlpGLXpoaURob2tWM3ZaTXNIVm5oUURqaDlQZGI0S3hUel8wVlROaW9aa0U0WGJxaFVtbW50aTlVWnQ4RTVmQWpQelNhQ1lyTEpfemM0a0NQQ0llMDVhWU5VN2FiRnhwcndsVWRVYkowb1FVWC04SXdPVEJtMW9DNHFRak5MMy0tVjl0OGdlUVp4T0R0RGh3?oc=5",
       "description": "BOFiP BOI-TVA-SECT-80-30-30 - 12/09/2012 impots.gouv.fr",
@@ -1676,18 +1757,18 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-SECT-50-30 - 12/09/2012 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-50-30 - TVA - Régimes sectoriels - Opérations bancaires et financières - Liquidation de la TVA - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjZJeGM1QTMzamt1TjZSR3N5dnA3TG0xZFlhQnd3dzhvZmVRM3RZU19CajFRWUxEOGI1U3FLaXhkREFrUWkzMWdvMlg5SkVMejdYd1JNM2o1dGIta1J0YWw0LW5OTVc0STZWTzNlT1Z0TExjSUFfamxwSzJyTzlqYW5aQ2dzejR0cFc1M2Q4SkdUdjZ3?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-50-30 - 12/09/2012 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-50-30 - TVA - Régimes sectoriels - Opérations bancaires et financières - Liquidation de la TVA impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-SECT-80-50 - 12/09/2012 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-80-50 - TVA - Régimes sectoriels - Agriculture - Bailleurs de biens ruraux - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEdCdXJoTmZYVE5rTF9RN0g4N3ZNZXpraUFCVVkyZEM5RmRIcWh4TV82TTk1cXlQNGZEN2g5YTNvaHhlMDYxX21abjQ0Z0xaV1ZES2RlU3F5R3JUZUhyNUFFU1MtODVCMHRKczR1REhZcGIwaFdkejBYbTNhYUFDREh4LWhGME5LbFhlR3U3Rjczdmk4?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-80-50 - 12/09/2012 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-80-50 - TVA - Régimes sectoriels - Agriculture - Bailleurs de biens ruraux impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1712,18 +1793,9 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-CHAMP-30-20-20 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUVxbUQwQ0pNTFlCaXBjNnl5ODlZNlAtaHRLMGpHcm9KM1JaYUVkOEhQOHNoU25tdGJPbEE3NGtnSVdkVnNGanJzbEdhUGZhcU1lRnR5cjdlcHRyT21xS2FJQUNib3M0OHc0TUVqWFcxNHg3b1RVMmNIMmpEUVBnSmlaeGdIX0JSM2dnLUlrUTZmVFppVmIwSw?oc=5",
-      "description": "BOFiP BOI-TVA-CHAMP-30-20-20 - 12/09/2012 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2012-09-12T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-SECT-80-40-20 - 12/09/2012 - impots.gouv.fr",
+      "title": "BOI-TVA-SECT-80-40-20 - TVA - Régimes sectoriels - Agriculture - Autres groupements d'exploitants agricoles - impots.gouv.fr",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTG1lbmJicmc5WGtyU3pvcXB1U0s2QlJqZDRiRmZxd0ItdWxQdVRyTW1kOFlDcnVWbUdvYkoxR2R6X3hzNjk0RTdHWlVaZVNFWDBoR29veUpQNWVHMlFmNEtiUnJ6YVNvZXNvNFo3T2laaEJZRDhFMUtFWlZtdEE1cEpLcXh2Ql9zZjlmZk1ON3dvdTBna2pv?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-80-40-20 - 12/09/2012 impots.gouv.fr",
+      "description": "BOI-TVA-SECT-80-40-20 - TVA - Régimes sectoriels - Agriculture - Autres groupements d'exploitants agricoles impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1784,36 +1856,9 @@
       "summary": ""
     },
     {
-      "title": "BOFiP BOI-TVA-CHAMP-30-30-10 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1c2Yi1taDZWdGttWENMM2ZRbldtWU1LVF9YeWNKZVZUZ0V5SFl3U1NhdW81eGRIcmFzd015TkEyQVU4MHo3RmxHVDVUOU51SlVfTzhKLWlTRER0b05fd2JvaWJBMU5zVS1KOHZORU8zTENzZTFpNThVa1hOMGdBVEFIOFZSM2thS1JwT2xRNV9Ldkc3cXc0bGVn?oc=5",
-      "description": "BOFiP BOI-TVA-CHAMP-30-30-10 - 12/09/2012 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2012-09-12T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-SECT-70 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWURtdDJiVXRVbGxPakFCd1JWX2ZoLXVZSUVmQ29XNzA2YnBqTGRNNTJ6UTRnNU9aTG94RmZkd1dWdUctd1h0NFc0MjVnNWJ3ay1oaVlOX1B2VWtxNDA4NC1hMFIwOHZHNVk3Z3ZEN195NGoyMVBxb0dmNnkxd2FMWHo0UEVoaTZINERBaGdMVQ?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-70 - 12/09/2012 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2012-09-12T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-SECT-90-80 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGE4YkNtVmpKR0lYanRXbDYtNzF1aTllZTA4MGQ0dE11RnRwamQ4LUxIUHhiLUdzOHhsdFNmZGRvbFpPckxaX3M2MkhKejVscks5SlpPV2VLZ2hjSVpPNklqX2VHX0M2b0h5R19hTHVraDQ4NDZBRVVMVUdfdFZUOTYtb01TYURmNlMxMTlISzZNRGRF?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-90-80 - 12/09/2012 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "2012-09-12T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP BOI-TVA-SECT-80-10 - 12/09/2012 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkQ4VnhEY0phQTB3SGI5VE9qX0Z6dXhUTlpZdFdKSGZJa3lsWTVxQl80ZzRvZXRKVkVTQmg0U1JMYTRTSm9PdUdWRFBUdGlqR3NISWdCQjdfS2wtWUNkQ1lPcEtXaEtRV0V0QVdZdC1lbXdoYUxsNGtWZUJmcUZDS1JfVTJFc0F6bGt0R1Z2NkpIOUk?oc=5",
-      "description": "BOFiP BOI-TVA-SECT-80-10 - 12/09/2012 impots.gouv.fr",
+      "title": "TVA - Champ d'application et territorialité - Acquisitions intracommunautaires de biens exonérées - impots.gouv.fr",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUVxbUQwQ0pNTFlCaXBjNnl5ODlZNlAtaHRLMGpHcm9KM1JaYUVkOEhQOHNoU25tdGJPbEE3NGtnSVdkVnNGanJzbEdhUGZhcU1lRnR5cjdlcHRyT21xS2FJQUNib3M0OHc0TUVqWFcxNHg3b1RVMmNIMmpEUVBnSmlaeGdIX0JSM2dnLUlrUTZmVFppVmIwSw?oc=5",
+      "description": "TVA - Champ d'application et territorialité - Acquisitions intracommunautaires de biens exonérées impots.gouv.fr",
       "source": "impots.gouv.fr",
       "published_at": "2012-09-12T07:00:00+00:00",
       "category": "Comptabilité & fiscalité",
@@ -1838,21 +1883,21 @@
       "summary": ""
     },
     {
+      "title": "Premier aperçu rapide du tracteur à hydrogène New Holland NH2 - Terre-net",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQanlVZVAxWHJLNmVSMWJNQnVKVFlTWWNPdV8wUDlDNzB3T0Q5VGhpRXMtcFFQY3pKd3FiVlRaNlBhdUw1ZTRtLXhuaXVkZzFnR0VUUWxjS2draUhsd3hzQU9KNksxSVBxR2RLS1JxOXFKckRDT3VXb0JDMGFQbjF2QkRJNE5EUdIBiwFBVV95cUxQSXFnTVJ6a0VhYks3RG10Um9JQmsyNGtPam9uTFh0VjRrbUk5eVBVSEVOMC12QVg1YmZjeklqUC0xdHZuZWJ6RENzQlFnM0t5MUU2N1R5Sk1iRHRBLWNfUkNtM0lkbjRwOWhSOVhpWjV0ZnlfNmxPanRhaDV3RG9JQks1c3o5bHJpckNN?oc=5",
+      "description": "Premier aperçu rapide du tracteur à hydrogène New Holland NH2 Terre-net",
+      "source": "Terre-net",
+      "published_at": "2009-02-06T08:00:00+00:00",
+      "category": "Secteur professionnel",
+      "summary": ""
+    },
+    {
       "title": "Les écoles spécialisées en comptabilité-gestion-finance - Studyrama.com",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmJ6ME93cWJobHljMjQ3YlROX3ZHSk1DQTBEX1ZwUGw4Z3MtRGVGamFTZ2ltRlpRcVBMdndmMFNGYlFIRTNrZl9EZ0tPcll6cVNHcjY5eGxseGVoNGRpczdGLUdOc0NXM3huam8tZXdFVFlCQlR4NWw1bDZyT2hsZXhqV2ZNT0IydjBSbUpxem5tOTViSEhsY1JiY2VNNC1rUlVRb1pPNDdsRTVMYnMtaE9nZlJsc0FEeW9jdWRVZnVWNjJuUG9zYw?oc=5",
       "description": "Les écoles spécialisées en comptabilité-gestion-finance Studyrama.com",
       "source": "Studyrama.com",
       "published_at": "2005-05-02T07:00:00+00:00",
       "category": "BTS Comptabilité-Gestion",
-      "summary": ""
-    },
-    {
-      "title": "BOFiP 3L322 - 10/05/1996 - impots.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHJnT1RUYTZSc3FNSmVzX1JHVFc1YWw0Q0ZuR19MLTBjU0R5dnVBVDM3RExYOHlpaHFMRGI0OFUyc2p0OVlTU1phRDlYYUlYSmJZOFhCRVBpTnRXbGU3ZWhEeTlhUmtoUHlWS3BLdG1aaXRpZkp5S0pMM3R3MFk5SnFlbFAycGRCSW1PZEYtSE9mQQ?oc=5",
-      "description": "BOFiP 3L322 - 10/05/1996 impots.gouv.fr",
-      "source": "impots.gouv.fr",
-      "published_at": "1996-05-10T07:00:00+00:00",
-      "category": "Comptabilité & fiscalité",
       "summary": ""
     },
     {
